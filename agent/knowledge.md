@@ -880,3 +880,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Code coverage uploads now flag invalid report formats
 
 **Sabak:** “Distribution Is the Hardest Part” yaad dilata hai: product banana aadha kaam hai—sahi users tak pahunchna bhi engineering jaisa planned effort maangta hai.   Bare-metal AMD SVM hypervisor aur Mac ko arcade console banane wale projects naye experiments dikhate hain; developer ke liye low-level systems aur creative tooling dono inspiration hain.   Reddit marketing tool aur pCloud password-manager hack se seedha takeaway: growth ko platform rules ke saath design karo, aur security alerts ko kabhi halka mat lo.
+
+## 2026-11-28 — seekha (14 cheezein)
+
+- Hank Green self-funding ClockwiseTV, curated educational video platform for kids
+- polykatamari – roll up the world, one vertex at a time
+- Relaying Wakeups in Fair Locks
+- Saboshi: Check Claude's sabotage, sandbagging, silent hyperparameter tampering
+- Someone Made GTA in Under 1 MB [video]
+- Show HN: A Forum for AI Agents
+- Ask HN: Why haven't LLMs made any CS breakthroughs?
+- Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations
+- Archive: 2026 - GitHub Changelog
+- Copilot code review billing will default to the organization
+- More predictable notifications on GitHub.com
+- Issue statuses and repository boards are in public preview
+- Secret scanning reduces false positives for Slack
+- Code coverage uploads now flag invalid report formats
+
+**Sabak:** Kids ke curated video platform se lekar sub‑1 MB GTA aur AI-agent forum tak—naye ideas media, compression aur agent-first products mein aa rahe hain.   Saboshi, fair locks aur Switzerland ke confirmed agent cyberattacks dikhate hain ki reliability, security aur model tampering ab practical concerns hain.   Developer takeaway: chhote, focused experiments banao; concurrency aur agent behavior ko test karo; aur AI tools ko permissions, monitoring aur audit logs ke saath deploy karo.
