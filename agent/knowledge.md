@@ -918,3 +918,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Code coverage uploads now flag invalid report formats
 
 **Sabak:** AI/data-center growth ka hidden bill ab debate mein hai, aur Jagex breach dikhata hai ki bade platforms bhi security se safe nahi.   Baaki links—Wix allegations, ChatGPT par critique, chat-format ka sawaal, Google Reader remake aur tennis scores—tech ke saath culture aur curiosity bhi explore karte hain.   Developer takeaway: infra cost aur security ko design ka hissa banao; saath hi, chhote side projects aur data visualization se useful products banane ke naye ideas mil sakte hain.
+
+## 2026-11-29 — seekha (14 cheezein)
+
+- YouTube Drums [video]
+- Krenov's Hand Planes
+- French computer museum Aconit could dissapear
+- Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists
+- Tw-origin/tw-framework has 138,819 lines of code – SLOC report by OctoCounts
+- Thomas L. Friedman author talks of AI as a "new species." [video]
+- Google Antigravity ACP using "custom-agent" consumes 4x quota per token
+- Minimum Square Partridge Packing with MiniZinc
+- Archive: 2026 - GitHub Changelog
+- Copilot code review billing will default to the organization
+- More predictable notifications on GitHub.com
+- Issue statuses and repository boards are in public preview
+- Secret scanning reduces false positives for Slack
+- Code coverage uploads now flag invalid report formats
+
+**Sabak:** Headlines ka mix hai: YouTube drums aur Krenov hand planes jaise maker-interest wale topics, saath hi Aconit computer museum ke possible disappearance ki khabar.   AI “Internet encryption crack” wali baat filhaal rumour hai; Google Antigravity ACP ka “custom-agent” 4× quota/token kha sakta hai—usage aur claims verify karo.   Developers ke liye kaam ki cheezein: tw-framework ka 138,819-line SLOC report codebase scale dikhata hai, aur MiniZinc packing problem constraint-optimization ka neat example hai.
