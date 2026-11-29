@@ -937,3 +937,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Code coverage uploads now flag invalid report formats
 
 **Sabak:** Headlines ka mix hai: YouTube drums aur Krenov hand planes jaise maker-interest wale topics, saath hi Aconit computer museum ke possible disappearance ki khabar.   AI “Internet encryption crack” wali baat filhaal rumour hai; Google Antigravity ACP ka “custom-agent” 4× quota/token kha sakta hai—usage aur claims verify karo.   Developers ke liye kaam ki cheezein: tw-framework ka 138,819-line SLOC report codebase scale dikhata hai, aur MiniZinc packing problem constraint-optimization ka neat example hai.
+
+## 2026-11-29 — seekha (14 cheezein)
+
+- ReFS for Linux by Paragon Software
+- Assessing Efficacy of Py-GC-MS – Nanoplastic and Microplastic Analysis in Blood
+- Nathan Benaich's State of AI: November 2026
+- 'Historic moment' as Europe to decide on continent's first human space programme
+- ToGo – Python bindings for TG, a fast C point-in-polygon library
+- UK DWP(Welfare and Pensions) services offline after cyber attack
+- Lemon Slice Nebula
+- Another viral music teacher faking videos
+- Archive: 2026 - GitHub Changelog
+- Copilot code review billing will default to the organization
+- More predictable notifications on GitHub.com
+- Issue statuses and repository boards are in public preview
+- Secret scanning reduces false positives for Slack
+- Code coverage uploads now flag invalid report formats
+
+**Sabak:** - **Naya:** Linux ke liye Paragon ka ReFS, TG ki fast point-in-polygon Python bindings, blood mein micro/nanoplastics jaanchne ka Py-GC-MS study, aur November 2026 ka State of AI update saamne aaye; Europe apne pehle human space programme par faisla karega.   - **Developer ke kaam ka:** ReFS support aur ToGo jaise tools filesystems aur geospatial code ke options badha sakte hain; State of AI se tech trends samjho—par library adopt karne se pehle maintenance, compatibility aur benchmarks check karo.   - **Dhyaan dene layak:** UK DWP services cyberattack ke baad offline hain—resilience, backups 
