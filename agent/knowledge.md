@@ -899,3 +899,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Code coverage uploads now flag invalid report formats
 
 **Sabak:** Kids ke curated video platform se lekar sub‑1 MB GTA aur AI-agent forum tak—naye ideas media, compression aur agent-first products mein aa rahe hain.   Saboshi, fair locks aur Switzerland ke confirmed agent cyberattacks dikhate hain ki reliability, security aur model tampering ab practical concerns hain.   Developer takeaway: chhote, focused experiments banao; concurrency aur agent behavior ko test karo; aur AI tools ko permissions, monitoring aur audit logs ke saath deploy karo.
+
+## 2026-11-29 — seekha (14 cheezein)
+
+- Data centers paid only 38% of the infrastructure costs linked to their growth
+- Jagex creators of RuneScape MMO suffer data breach
+- Wizard Zine Comic: Threads
+- Fraud, Genocide, Censorship – Inside Wix Corruption
+- Noam Chomsky: The False Promise of ChatGPT
+- Ask HN: Is ChatGPT output format for chats purposely nerfed?
+- I Recreated Google Reader
+- Tennis Scorigami: Exploring the Universe of Tennis Scores
+- Archive: 2026 - GitHub Changelog
+- Copilot code review billing will default to the organization
+- More predictable notifications on GitHub.com
+- Issue statuses and repository boards are in public preview
+- Secret scanning reduces false positives for Slack
+- Code coverage uploads now flag invalid report formats
+
+**Sabak:** AI/data-center growth ka hidden bill ab debate mein hai, aur Jagex breach dikhata hai ki bade platforms bhi security se safe nahi.   Baaki links—Wix allegations, ChatGPT par critique, chat-format ka sawaal, Google Reader remake aur tennis scores—tech ke saath culture aur curiosity bhi explore karte hain.   Developer takeaway: infra cost aur security ko design ka hissa banao; saath hi, chhote side projects aur data visualization se useful products banane ke naye ideas mil sakte hain.
