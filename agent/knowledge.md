@@ -975,3 +975,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Code coverage uploads now flag invalid report formats
 
 **Sabak:** Naya: UE5 me fluid sim zyada cinematic ho rahi hai; Ebitengine ka switch lightweight game dev ki taraf ishara karta hai, aur SocialSpec websites ko social ka future maanta hai.   Kaam ki baat: 1B LLM ko 100B tokens par train karne ke lessons, country-filtered remote jobs, aur Swarm ki end-to-end encryption—AI, career aur privacy ke practical signals hain.   Baaki headlines bhi context deti hain: egg production ka animal-impact claim aur 2026 stock rotation; developer ke liye takeaway hai tools aur infra par nazar rakho, par numbers/claims verify karke hi decisions lo.
+
+## 2026-11-30 — seekha (14 cheezein)
+
+- Happy Birthday, ChatGPT - A Small Timeline of Large Language Models
+- I Use AI to Refresh Old Content: The Engine Behind It
+- The new robber barons aren't ready for the fight
+- Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs
+- Stock perps on Hyperliquid are more predictable when Nasdaq is closed
+- Estonia's top court overturns decision to allow mobile device voting in election
+- The Power of Glaude
+- Aligning language models with human preferences
+- Archive: 2026 - GitHub Changelog
+- Copilot code review billing will default to the organization
+- More predictable notifications on GitHub.com
+- Issue statuses and repository boards are in public preview
+- Secret scanning reduces false positives for Slack
+- Code coverage uploads now flag invalid report formats
+
+**Sabak:** LLMs ka safar, human-preference alignment aur AI se purana content refresh karna—AI ab sirf generate nahi, balki existing kaam ko behtar banane ka tool bhi hai.   Developer ke liye Rust me Nvidia ka clean-room Linux driver ek naya open-source option hai; saath hi alignment aur AI-engine workflows par nazar rakhna kaam aa sakta hai.   Baaki headlines tech ke wider asar dikhati hain—platform power, market behavior aur digital voting—par inke details headline se aage verify karne honge.
