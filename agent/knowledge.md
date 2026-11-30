@@ -956,3 +956,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Code coverage uploads now flag invalid report formats
 
 **Sabak:** - **Naya:** Linux ke liye Paragon ka ReFS, TG ki fast point-in-polygon Python bindings, blood mein micro/nanoplastics jaanchne ka Py-GC-MS study, aur November 2026 ka State of AI update saamne aaye; Europe apne pehle human space programme par faisla karega.   - **Developer ke kaam ka:** ReFS support aur ToGo jaise tools filesystems aur geospatial code ke options badha sakte hain; State of AI se tech trends samjho—par library adopt karne se pehle maintenance, compatibility aur benchmarks check karo.   - **Dhyaan dene layak:** UK DWP services cyberattack ke baad offline hain—resilience, backups 
+
+## 2026-11-30 — seekha (14 cheezein)
+
+- Realtime Waterbending: Cinematic 3D Fluid Simulation (UE5) [video]
+- Why I Switched from Godot to Ebitengine (2025)
+- SocialSpec – The future of social media is websites
+- Egg production kills more animals than beef, pork, and lamb combined
+- Remote tech jobs that show which countries can apply
+- Reflections on training a 1B LLM on 100B tokens from scratch
+- The Second Great Stock Market Rotation of 2026
+- Swarm: Serverless, end-to-end encrypted messaging and calls
+- Archive: 2026 - GitHub Changelog
+- Copilot code review billing will default to the organization
+- More predictable notifications on GitHub.com
+- Issue statuses and repository boards are in public preview
+- Secret scanning reduces false positives for Slack
+- Code coverage uploads now flag invalid report formats
+
+**Sabak:** Naya: UE5 me fluid sim zyada cinematic ho rahi hai; Ebitengine ka switch lightweight game dev ki taraf ishara karta hai, aur SocialSpec websites ko social ka future maanta hai.   Kaam ki baat: 1B LLM ko 100B tokens par train karne ke lessons, country-filtered remote jobs, aur Swarm ki end-to-end encryption—AI, career aur privacy ke practical signals hain.   Baaki headlines bhi context deti hain: egg production ka animal-impact claim aur 2026 stock rotation; developer ke liye takeaway hai tools aur infra par nazar rakho, par numbers/claims verify karke hi decisions lo.
