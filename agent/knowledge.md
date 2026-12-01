@@ -994,3 +994,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Code coverage uploads now flag invalid report formats
 
 **Sabak:** LLMs ka safar, human-preference alignment aur AI se purana content refresh karna—AI ab sirf generate nahi, balki existing kaam ko behtar banane ka tool bhi hai.   Developer ke liye Rust me Nvidia ka clean-room Linux driver ek naya open-source option hai; saath hi alignment aur AI-engine workflows par nazar rakhna kaam aa sakta hai.   Baaki headlines tech ke wider asar dikhati hain—platform power, market behavior aur digital voting—par inke details headline se aage verify karne honge.
+
+## 2026-12-01 — seekha (14 cheezein)
+
+- What Anthropic's quantum algorithms mean for lattice-based proof systems, Jolt
+- Mathematician Claims OpenAI Paper Is First Instance of AI Theory-Building
+- Show HN: Push MFA for SSH and sudo that falls back to offline codes
+- Flipper One to ship with half the advertised RAM
+- Open source firmware for the Zoyi oscilloscope
+- Dr. Marko A. Rodriguez Quantum Processes in Graph Computing [video]
+- Show HN: LocalInbox – an email app for Mac and iPhone with on-device AI
+- Take care redacting WebP images
+- Archive: 2026 - GitHub Changelog
+- Deprecating redirect URI fragments for OAuth and GitHub Apps
+- Claude Opus 4.8 (fast) deprecated on November 30, 2026
+- Automation and more in GitHub Copilot for JetBrains
+- GitHub Code Quality enablement and disablement fixes
+- npm batch approval releases for staged packages
+
+**Sabak:** Quantum algorithms ab lattice-based proof systems aur Jolt tak pahunch rahe hain; saath hi AI theory-building ka claim bhi nayi research debate khol raha hai.   Dev tools mein SSH/sudo ke liye push MFA + offline fallback, aur Mac/iPhone par on-device AI email app jaise practical ideas dikh rahe hain.   Hardware specs verify karo—Flipper One advertised RAM se kam ke saath ship hoga—aur WebP redact karte waqt image metadata/pixels bhi sahi se sanitize karo.
