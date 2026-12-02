@@ -1013,3 +1013,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - npm batch approval releases for staged packages
 
 **Sabak:** Quantum algorithms ab lattice-based proof systems aur Jolt tak pahunch rahe hain; saath hi AI theory-building ka claim bhi nayi research debate khol raha hai.   Dev tools mein SSH/sudo ke liye push MFA + offline fallback, aur Mac/iPhone par on-device AI email app jaise practical ideas dikh rahe hain.   Hardware specs verify karo—Flipper One advertised RAM se kam ke saath ship hoga—aur WebP redact karte waqt image metadata/pixels bhi sahi se sanitize karo.
+
+## 2026-12-02 — seekha (14 cheezein)
+
+- Farewell to the Department of Education, a 50-Year Failure
+- Electrify America is gearing up for 800 kW EV charging
+- Langium open source language engineering tool
+- The Trump administration Has a New Mission for the Peace Corps
+- Direct Access to the Apple Neural Engine
+- When an LLM gets the answer wrong, a score doesn't tell you why
+- Ingressing Minds: Causal, Non-Physical Patterns In-Form Embodiments
+- Writing Confident Code
+- GitHub Changelog
+- Targeted organization model rules are closing down
+- Upcoming GitHub platform limits protect the customer experience
+- The GitHub command palette, rebuilt
+- Deprecating redirect URI fragments for OAuth and GitHub Apps
+- Claude Opus 4.8 (fast) deprecated on November 30, 2026
+
+**Sabak:** - Headlines mein EV fast-charging, Apple Neural Engine tak direct access, aur Langium jaise language-engineering tools ki khabar hai—hardware aur developer tooling dono aage badh rahe hain. - LLM ka score galti ki wajah nahi batata; evaluation mein reasoning, failure cases aur debugging signals bhi chahiye. “Writing Confident Code” bhi isi practical quality mindset se juda hai. - Developer takeaway: Langium aur Neural Engine access jaise tools explore karo, aur AI features ko sirf score se nahi, balki explainable tests se validate karo; baaki headlines zyada policy ya speculative angle ki hain
