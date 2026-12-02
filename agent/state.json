@@ -2,7 +2,7 @@
   "paused": false,
   "learn_count": 55,
   "last_learn": "2026-12-02T00:47:48Z",
-  "score": 101,
+  "score": 102,
   "history": [
     {
       "at": "2026-11-13T13:41:43Z",
@@ -256,18 +256,6 @@
     }
   ],
   "brain": [
-    {
-      "at": "2026-11-13T11:32:32Z",
-      "chuna": [
-        "Har baar: data kitna purana hai batao",
-        "seekho: India ke tech/AI niyam aur market ke naye tools"
-      ],
-      "wajah": [
-        "Swag ke 1 aadesh bache hain",
-        "knowledge me Bharat wala hissa kam hai"
-      ],
-      "hua": []
-    },
     {
       "at": "2026-11-13T18:45:08Z",
       "chuna": [
@@ -808,6 +796,14 @@
     },
     {
       "at": "2026-12-02T01:15:53Z",
+      "chuna": [],
+      "wajah": [
+        "sab kaam ho chuke — khud naye kaam dhoondhe"
+      ],
+      "hua": []
+    },
+    {
+      "at": "2026-12-02T22:57:46Z",
       "chuna": [],
       "wajah": [
         "sab kaam ho chuke — khud naye kaam dhoondhe"
