@@ -1032,3 +1032,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Claude Opus 4.8 (fast) deprecated on November 30, 2026
 
 **Sabak:** - Headlines mein EV fast-charging, Apple Neural Engine tak direct access, aur Langium jaise language-engineering tools ki khabar hai—hardware aur developer tooling dono aage badh rahe hain. - LLM ka score galti ki wajah nahi batata; evaluation mein reasoning, failure cases aur debugging signals bhi chahiye. “Writing Confident Code” bhi isi practical quality mindset se juda hai. - Developer takeaway: Langium aur Neural Engine access jaise tools explore karo, aur AI features ko sirf score se nahi, balki explainable tests se validate karo; baaki headlines zyada policy ya speculative angle ki hain
+
+## 2026-12-03 — seekha (14 cheezein)
+
+- A rule buried among 3k facts: pushing rules to coding agents vs. search
+- Be a switch. Be a router. Learn networking by making the decisions yourself
+- Devin AI Replacement?
+- Let me be clear: AI is a national emergency
+- Study finds potatoes grown in simulated lunar soil match Earth-grown performance
+- Why the NSA Wants You to Hurry
+- Man mods a real working browser in GTA 6 phone
+- The Weird Thing About San Francisco's Hottest Startups
+- GitHub Changelog
+- Per-model token breakdown in the AI usage REST API
+- Billing usage report API limited to the past 24 months
+- Usage reports now include a user ID column
+- pull_request_target enforcement begins December 2
+- Targeted organization model rules are closing down
+
+**Sabak:** Rules ko hazaaron facts ke beech dabaane ke bajay coding agent ko seedha do; aur networking ko decisions khud lekar seekhne wale tools bhi aa rahe hain.   AI agents ki jobs, AI ko “national emergency” kehne wali rhetoric, aur startup-world ke trends—sab par debate garam hai; headlines claims hain, final verdict nahi.   Developer takeaway: rules ko explicit aur searchable rakho, agents ko routing/decision tasks par test karo, aur AI hype se alag apne product ki real value naapte raho.
