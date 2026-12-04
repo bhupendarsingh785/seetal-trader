@@ -2,7 +2,7 @@
   "paused": false,
   "learn_count": 57,
   "last_learn": "2026-12-04T03:45:22Z",
-  "score": 100,
+  "score": 101,
   "history": [
     {
       "at": "2026-11-14T04:15:45Z",
@@ -256,16 +256,6 @@
     }
   ],
   "brain": [
-    {
-      "at": "2026-11-13T23:55:39Z",
-      "chuna": [
-        "Har baar: data kitna purana hai batao"
-      ],
-      "wajah": [
-        "Swag ke 1 aadesh bache hain"
-      ],
-      "hua": []
-    },
     {
       "at": "2026-11-14T04:24:13Z",
       "chuna": [
@@ -802,6 +792,14 @@
     },
     {
       "at": "2026-12-03T21:58:39Z",
+      "chuna": [],
+      "wajah": [
+        "sab kaam ho chuke — khud naye kaam dhoondhe"
+      ],
+      "hua": []
+    },
+    {
+      "at": "2026-12-04T10:56:50Z",
       "chuna": [],
       "wajah": [
         "sab kaam ho chuke — khud naye kaam dhoondhe"
