@@ -1070,3 +1070,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Connect Azure DevOps, Trello, Cypress, and more to Copilot
 
 **Sabak:** KubeCon se o11y ke field notes, Qwen 4 MoE ka architecture, AI-designed interfaces aur agent-built YouTube→Last.fm scrobbler—AI aur developer tooling dono mein naye experiments dikh rahe hain.   Baaki headlines SMR claims, mile ki history, unusual trades aur “The Nature of the Job” jaise science, finance aur culture ke alag-alag rabbit holes hain.   Developer takeaway: model architecture aur agent workflows ko samjho, par AI designs ko usability ke saath test karo; production mein observability aur reliable integrations ab bhi core kaam hain.
+
+## 2026-12-04 — seekha (14 cheezein)
+
+- Tokens to root cause: AI agent costs on Grafana LGTM, ClickHouse and Parseable
+- Autonomous Testing with Time-Traveling Agents in a Chaotic Multiverse [video]
+- Preprints are surging: how will science deal with the deluge?
+- MojoSplat: 3D Gaussian Splatting, training and rendering, written in Mojo
+- PostgreSQL Branching for Amazon Aurora
+- El Niño warming spell is strongest ever recorded: UN
+- Bohr on Biology: Niels Bohr wondered if life was beyond physics
+- HPE Hybrid Cloud biz burns through quarterly AI budget in a month
+- GitHub Changelog
+- CodeQL 2.27.5/6 improves precision and updates bundled JDK
+- GitHub Copilot server-to-server authentication is now generally available
+- Pull request Overview updates for comments and reviews
+- Copilot code review: Dependency vulnerability and license compliance scans
+- Focused issue timeline in public preview
+
+**Sabak:** AI agents ke token-level costs, time-travel testing aur MojoSplat jaise naye tools spotlight mein hain; Aurora PostgreSQL branching bhi cloud workflows ko zyada flexible bana sakti hai.   Developers ke liye kaam ki baat: agent spend ko Grafana/ClickHouse/Parseable se trace karo, branching se experiments alag rakho, aur autonomous testing ko apne use case par evaluate karo.   Baaki headlines—preprint overload, El Niño ka record warming, biology par Bohr ki soch, aur HPE ka AI-budget burn—science aur AI ke broader impact ka reminder hain.
