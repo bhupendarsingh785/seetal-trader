@@ -1051,3 +1051,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Targeted organization model rules are closing down
 
 **Sabak:** Rules ko hazaaron facts ke beech dabaane ke bajay coding agent ko seedha do; aur networking ko decisions khud lekar seekhne wale tools bhi aa rahe hain.   AI agents ki jobs, AI ko “national emergency” kehne wali rhetoric, aur startup-world ke trends—sab par debate garam hai; headlines claims hain, final verdict nahi.   Developer takeaway: rules ko explicit aur searchable rakho, agents ko routing/decision tasks par test karo, aur AI hype se alag apne product ki real value naapte raho.
+
+## 2026-12-04 — seekha (14 cheezein)
+
+- KubeCon NA 2026: O11y Notes from a 13,000-Kilometer Journey to Salt Lake City
+- Rebutting Josephson's MSR claims about SMRs
+- Why are there 5,280 feet in a mile instead of a round 5,000?
+- Architectural breakdownof Qwen 4 35bA3B MOE ( 56B)
+- Cantor-Backed BGC Alerts Singapore Police over Unusual Trades
+- A YouTube → Last.fm scrobbler, as told by the agent
+- Designs by Gestalt, the AI model that beat professional designers
+- The Nature of the Job
+- GitHub Changelog
+- GitHub Copilot server-to-server authentication is now generally available
+- Pull request Overview updates for comments and reviews
+- Copilot code review: Dependency vulnerability and license compliance scans
+- Focused issue timeline in public preview
+- Connect Azure DevOps, Trello, Cypress, and more to Copilot
+
+**Sabak:** KubeCon se o11y ke field notes, Qwen 4 MoE ka architecture, AI-designed interfaces aur agent-built YouTube→Last.fm scrobbler—AI aur developer tooling dono mein naye experiments dikh rahe hain.   Baaki headlines SMR claims, mile ki history, unusual trades aur “The Nature of the Job” jaise science, finance aur culture ke alag-alag rabbit holes hain.   Developer takeaway: model architecture aur agent workflows ko samjho, par AI designs ko usability ke saath test karo; production mein observability aur reliable integrations ab bhi core kaam hain.
