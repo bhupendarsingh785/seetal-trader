@@ -1089,3 +1089,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Focused issue timeline in public preview
 
 **Sabak:** AI agents ke token-level costs, time-travel testing aur MojoSplat jaise naye tools spotlight mein hain; Aurora PostgreSQL branching bhi cloud workflows ko zyada flexible bana sakti hai.   Developers ke liye kaam ki baat: agent spend ko Grafana/ClickHouse/Parseable se trace karo, branching se experiments alag rakho, aur autonomous testing ko apne use case par evaluate karo.   Baaki headlines—preprint overload, El Niño ka record warming, biology par Bohr ki soch, aur HPE ka AI-budget burn—science aur AI ke broader impact ka reminder hain.
+
+## 2026-12-04 — seekha (14 cheezein)
+
+- Show HN: Amazon Ergo running on Apple M3 Ultras at up to 70 tok/sec
+- For the First Time, Physicists Have Observed Light Reflecting Backward in Time
+- Commodore Mobile
+- Berggruen Philosophy Prize Goes to Thomas Nagel
+- OpenAI solved a problem in computer science and didn't even notice
+- Trump's AI Rebrand Has Created a New Domain-Name Gold Rush
+- eBay to remove $100M GameStop auction citing 'policy violation'
+- Show HN: Tunefuse – snappy Apple music player for macOS
+- GitHub Changelog
+- GitHub Copilot in VS Code, November 2026 releases
+- Repository code coverage view is now in public preview
+- CodeQL 2.27.5/6 improves precision and updates bundled JDK
+- GitHub Copilot server-to-server authentication is now generally available
+- Pull request Overview updates for comments and reviews
+
+**Sabak:** Amazon Ergo ka M3 Ultra par 70 tok/sec chalna local inference ki speed dikhata hai; backward-time light aur OpenAI wali CS discovery fundamental research ke naye twists hain.   Commodore Mobile, Tunefuse aur AI rebrand ke chakkar mein domain gold rush naye products/branding ki halchal dikhate hain; Nagel prize aur eBay ka GameStop auction removal baaki headlines hain.   Developers ke liye: local model performance benchmark karo, OpenAI ki discovery ko detail mein dekho, aur naye tools/domain trends ko product ideas ke liye scan karo.
