@@ -1146,3 +1146,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Repository code coverage view is now in public preview
 
 **Sabak:** Rust-based Laravel-style framework ne benchmark mein ~27x speed dikhayi, aur Qwen model ne apna inference engine banakar llama.cpp se 2x performance claim ki—AI tooling aur runtime tezi se badal rahe hain.   Workerd-OS stateless Linux laata hai; saath hi chaar coding agents ka ek hi rules file ko alag samajhna dikhata hai ki Markdown instructions security boundary nahi hoti.   Developer takeaway: benchmarks ko apne workload par verify karo, agent permissions ko sandbox karo, aur AI tools/data ke license aur training clauses dhyan se padho.
+
+## 2026-12-05 — seekha (14 cheezein)
+
+- Wetware: Beyond Software Engineering
+- Be Vulnerable
+- Musk Endorses Autonomous Airstream Concept Built on Tesla Robovan
+- Where else does P-256 live?
+- Traces of an ancient mountain range bigger than anything on Earth today
+- Charles O'Rear, Photographer Behind the Iconic Windows XP Wallpaper, Dies at 84
+- Why Don't We Try These Experiments?
+- A new app for girls 16+ to find their people
+- GitHub Changelog
+- Billing contact email verification is now available
+- New GitHub Apps and OAuth apps require expiring user tokens
+- Copilot usage metrics API adds user pull request activity
+- GitHub Copilot in VS Code, November 2026 releases
+- Repository code coverage view is now in public preview
+
+**Sabak:** Naya: headlines mein wetware, P-256 aur experiments jaise tech ideas ke saath community apps aur autonomous vehicles bhi hain—plus ek ancient mountain range ki discovery aur Windows XP wallpaper ke photographer ki khabar.   Developer ke liye kaam ka: software sirf code nahi—insaan, trust aur vulnerability bhi system ka hissa hain; P-256 jaise crypto primitives kin-kin jagahon par use hote hain, yeh explore karo.   Sabaq: naye experiments try karo, real users ki needs samjho, aur tech ko insani connection se jodo—wahi achhe products ki shuruaat hai.
