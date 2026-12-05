@@ -1108,3 +1108,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Pull request Overview updates for comments and reviews
 
 **Sabak:** Amazon Ergo ka M3 Ultra par 70 tok/sec chalna local inference ki speed dikhata hai; backward-time light aur OpenAI wali CS discovery fundamental research ke naye twists hain.   Commodore Mobile, Tunefuse aur AI rebrand ke chakkar mein domain gold rush naye products/branding ki halchal dikhate hain; Nagel prize aur eBay ka GameStop auction removal baaki headlines hain.   Developers ke liye: local model performance benchmark karo, OpenAI ki discovery ko detail mein dekho, aur naye tools/domain trends ko product ideas ke liye scan karo.
+
+## 2026-12-05 — seekha (14 cheezein)
+
+- Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption
+- Show HN: Dani, a team of AI agents that works on your own computer
+- Mixpanel security incident notice – 2026-12-04
+- Commitment tuning: Training reasoning models without annotated rationales
+- Information Risk Insights Study: Xtreme Edition, 2026
+- Brendan Eich talks JavaScript history (2008)
+- Show HN: Weft – A Harness for Creating
+- A Few Notes on Message Passing - Erlang
+- GitHub Changelog
+- Billing contact email verification is now available
+- New GitHub Apps and OAuth apps require expiring user tokens
+- Copilot usage metrics API adds user pull request activity
+- GitHub Copilot in VS Code, November 2026 releases
+- Repository code coverage view is now in public preview
+
+**Sabak:** AI ka असर cryptography ke future-risk se lekar local computer par agents aur bina annotated rationales ke reasoning-model training tak फैल रहा hai.   Mixpanel ka security notice aur “Information Risk” study yaad dilate hain: AI features ke saath data access, logging aur incident response bhi design karo.   Developer takeaway: JavaScript ki history, Erlang message-passing aur Weft jaise creation tools dekho—fundamentals aur naye workflows dono kaam aayenge; crypto claims ko headlines se nahi, evidence se assess karo.
