@@ -1127,3 +1127,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Repository code coverage view is now in public preview
 
 **Sabak:** AI ka असर cryptography ke future-risk se lekar local computer par agents aur bina annotated rationales ke reasoning-model training tak फैल रहा hai.   Mixpanel ka security notice aur “Information Risk” study yaad dilate hain: AI features ke saath data access, logging aur incident response bhi design karo.   Developer takeaway: JavaScript ki history, Erlang message-passing aur Weft jaise creation tools dekho—fundamentals aur naye workflows dono kaam aayenge; crypto claims ko headlines se nahi, evidence se assess karo.
+
+## 2026-12-05 — seekha (14 cheezein)
+
+- Show HN: I benchmarked Larust against Laravel Rust (~27x faster)
+- Workerd-OS – stateless Linux for Cloudflare Workers
+- Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries
+- Science as Culture and the Science of Meaning
+- Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp
+- Pelicans on a bike: May 2024 – Nov 2026
+- MI6 chief warns of catastrophic risks of AI
+- Chamberlain giving itself permanent license to your data: may use it to train AI
+- GitHub Changelog
+- Billing contact email verification is now available
+- New GitHub Apps and OAuth apps require expiring user tokens
+- Copilot usage metrics API adds user pull request activity
+- GitHub Copilot in VS Code, November 2026 releases
+- Repository code coverage view is now in public preview
+
+**Sabak:** Rust-based Laravel-style framework ne benchmark mein ~27x speed dikhayi, aur Qwen model ne apna inference engine banakar llama.cpp se 2x performance claim ki—AI tooling aur runtime tezi se badal rahe hain.   Workerd-OS stateless Linux laata hai; saath hi chaar coding agents ka ek hi rules file ko alag samajhna dikhata hai ki Markdown instructions security boundary nahi hoti.   Developer takeaway: benchmarks ko apne workload par verify karo, agent permissions ko sandbox karo, aur AI tools/data ke license aur training clauses dhyan se padho.
