@@ -1165,3 +1165,16 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Repository code coverage view is now in public preview
 
 **Sabak:** Naya: headlines mein wetware, P-256 aur experiments jaise tech ideas ke saath community apps aur autonomous vehicles bhi hain—plus ek ancient mountain range ki discovery aur Windows XP wallpaper ke photographer ki khabar.   Developer ke liye kaam ka: software sirf code nahi—insaan, trust aur vulnerability bhi system ka hissa hain; P-256 jaise crypto primitives kin-kin jagahon par use hote hain, yeh explore karo.   Sabaq: naye experiments try karo, real users ki needs samjho, aur tech ko insani connection se jodo—wahi achhe products ki shuruaat hai.
+
+## 2026-12-06 — seekha (8 cheezein)
+
+- GitHub Changelog
+- Billing contact email verification is now available
+- New GitHub Apps and OAuth apps require expiring user tokens
+- Copilot usage metrics API adds user pull request activity
+- GitHub Copilot in VS Code, November 2026 releases
+- Repository code coverage view is now in public preview
+- CodeQL 2.27.5/6 improves precision and updates bundled JDK
+- GitHub Copilot server-to-server authentication is now generally available
+
+**Sabak:** Naya: Billing email verification, naye GitHub/OAuth apps ke liye expiring user tokens, Copilot PR-activity metrics, aur server-to-server auth ab GA—saath hi VS Code Copilot updates.   Code quality side par repository coverage view public preview mein hai; CodeQL 2.27.5/6 precision sudhaarta hai aur bundled JDK update karta hai.   Developer ke kaam ka: app auth/token flows aur billing contacts check karo, metrics se Copilot usage samjho, aur coverage + CodeQL updates ko apne CI/review workflow mein evaluate karo.
