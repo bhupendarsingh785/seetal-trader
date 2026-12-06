@@ -1178,3 +1178,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - GitHub Copilot server-to-server authentication is now generally available
 
 **Sabak:** Naya: Billing email verification, naye GitHub/OAuth apps ke liye expiring user tokens, Copilot PR-activity metrics, aur server-to-server auth ab GA—saath hi VS Code Copilot updates.   Code quality side par repository coverage view public preview mein hai; CodeQL 2.27.5/6 precision sudhaarta hai aur bundled JDK update karta hai.   Developer ke kaam ka: app auth/token flows aur billing contacts check karo, metrics se Copilot usage samjho, aur coverage + CodeQL updates ko apne CI/review workflow mein evaluate karo.
+
+## 2026-12-06 — seekha (14 cheezein)
+
+- OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY
+- LilCaddie – keep agent state outside the harness
+- Noise from Vineland, New Jersey data center 'pervasive and inescapable'– lawsuit
+- Kernel Optimization in Pictures
+- Show HN: PipRank – Ad-free Backgammon and Mahbusa, Elo ratings, daily analysis
+- Whole Language
+- Show HN: Ghostless – Open-source direct ATS job radar with zero ghost jobs
+- Surface-modified medical gloves could help fight hospital-acquired infections
+- GitHub Changelog
+- Billing contact email verification is now available
+- New GitHub Apps and OAuth apps require expiring user tokens
+- Copilot usage metrics API adds user pull request activity
+- GitHub Copilot in VS Code, November 2026 releases
+- Repository code coverage view is now in public preview
+
+**Sabak:** 1. **Kya naya hai:** OpenAI ka “$3B ad run rate” ek din ke revenue ko saalana pace par project karke nikla; LilCaddie agents ka state harness ke bahar rakhta hai, aur kernel optimization ko visuals se samjhata hai.   2. **Developer ke kaam ka:** Agent state ko harness se alag rakhna portability aur recovery mein madad de sakta hai; kernel-optimization wali guide performance tuning samajhne ke kaam aayegi.   3. **Baaki headlines:** PipRank ad-free backgammon aur ratings deta hai, Ghostless ATS listings ko verify karne ka tool hai; data-center noise aur infection-fighting gloves wali khabrein te
