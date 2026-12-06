@@ -1197,3 +1197,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Repository code coverage view is now in public preview
 
 **Sabak:** 1. **Kya naya hai:** OpenAI ka “$3B ad run rate” ek din ke revenue ko saalana pace par project karke nikla; LilCaddie agents ka state harness ke bahar rakhta hai, aur kernel optimization ko visuals se samjhata hai.   2. **Developer ke kaam ka:** Agent state ko harness se alag rakhna portability aur recovery mein madad de sakta hai; kernel-optimization wali guide performance tuning samajhne ke kaam aayegi.   3. **Baaki headlines:** PipRank ad-free backgammon aur ratings deta hai, Ghostless ATS listings ko verify karne ka tool hai; data-center noise aur infection-fighting gloves wali khabrein te
+
+## 2026-12-06 — seekha (14 cheezein)
+
+- New Yorkers turn against Mamdani as protests erupt [video]
+- Show HN: Webcadr, a MIT CADR Lisp Machine emulator, runs in browser
+- Show HN: ExoJIT: define and run fused kernels in Python
+- Ask HN: What Happened to Model Hardware Standard?
+- DrawOx – AI-powered construction management platform
+- Drift – See how far you drift from your intentions
+- 2023 Elson Ethics Lecture by John Tasioulas, Institute for Ethics in AI,Oxford
+- Building a unblocked network (games, movies, chat, web proxy)
+- GitHub Changelog
+- Billing contact email verification is now available
+- New GitHub Apps and OAuth apps require expiring user tokens
+- Copilot usage metrics API adds user pull request activity
+- GitHub Copilot in VS Code, November 2026 releases
+- Repository code coverage view is now in public preview
+
+**Sabak:** - Headlines ka mix hai: NYC politics me protest/anti-Mamdani sentiment, aur baaki me AI, retro-computing aur online tools—yaani tech ki duniya hardware se lekar daily habits tak phail rahi hai. - Developers ke liye Webcadr Lisp-machine emulator aur ExoJIT ke Python me fused kernels chalane wale idea par nazar daalo; dono browser-based computing aur performance experimentation ke liye interesting hain. - DrawOx AI ko construction workflows me laata hai, Drift intentions aur actual behavior ka gap dikhata hai; “unblocked network” aur model-hardware standards wali discussion se infra, access aur 
