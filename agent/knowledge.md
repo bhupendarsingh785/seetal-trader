@@ -1235,3 +1235,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Repository code coverage view is now in public preview
 
 **Sabak:** Naya: AI-driven cyberattacks, TV viewing surveillance aur AI/world-model research headlines mein hain; saath hi Python ke liye local mutation testing aur flaky timing tests par practical reads hain.   Developers ke kaam ka: IPs ko blindly block karne ke bajay threat intel verify karo, privacy-conscious telemetry rakho, aur tests mein clock/timing assumptions check karo.   Baaki headlines—tick-borne meat allergy, AI ka darr, aur Tesla–SpaceX deal—tech ke human aur business context ke liye hain; JEPA benchmark ko interactive article se detail mein samjho.
+
+## 2026-12-07 — seekha (14 cheezein)
+
+- GenSS: Generative supersampling for real-time path tracing
+- My DIY Gadgets and Software Lab
+- Let's Write a Simple Intel 8080 Disassembler
+- Raspberry Pi 5 sees suspend to RAM support
+- People Are Panicking About the Sale of Ingram Content Group
+- Most codecs are now patent-free
+- Over €15M in U.S. computer chips stolen in Amsterdam's Schiphol Airport
+- Tiny WebGL Vector gfx cozy wandered
+- GitHub Changelog
+- Billing contact email verification is now available
+- New GitHub Apps and OAuth apps require expiring user tokens
+- Copilot usage metrics API adds user pull request activity
+- GitHub Copilot in VS Code, November 2026 releases
+- Repository code coverage view is now in public preview
+
+**Sabak:** - **GenSS** real-time path tracing ko generative supersampling se tez/saaf karne ki koshish hai; graphics aur ML devs ke liye latency–quality trade-offs dekhne layak hain.   - **DIY lab, 8080 disassembler, Pi 5 suspend-to-RAM, patent-free codecs**—sab hardware/software ke andar jhaankne ke projects hain; retro tooling, embedded systems aur media apps ke liye practical ideas mil sakte hain.   - **Ingram Content Group ki sale par chinta, Schiphol se chips ki chori, aur “Tiny WebGL Vector gfx”**—business risk, supply-chain security aur lightweight browser graphics teen alag signals hain; apne pro
