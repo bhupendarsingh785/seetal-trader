@@ -1216,3 +1216,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Repository code coverage view is now in public preview
 
 **Sabak:** - Headlines ka mix hai: NYC politics me protest/anti-Mamdani sentiment, aur baaki me AI, retro-computing aur online tools—yaani tech ki duniya hardware se lekar daily habits tak phail rahi hai. - Developers ke liye Webcadr Lisp-machine emulator aur ExoJIT ke Python me fused kernels chalane wale idea par nazar daalo; dono browser-based computing aur performance experimentation ke liye interesting hain. - DrawOx AI ko construction workflows me laata hai, Drift intentions aur actual behavior ka gap dikhata hai; “unblocked network” aur model-hardware standards wali discussion se infra, access aur 
+
+## 2026-12-07 — seekha (14 cheezein)
+
+- FBI Publishes 102 IP Addresses Tied to AI-Automated Cyberattacks
+- Hisense smart TVs fingerprint what you watch every 2.7 seconds
+- The quest to understand a tick-borne allergy to red meat
+- Why do we fear AI?
+- From WITHIN – Local mutation testing for Python
+- Your Test Clock Is Lying to You
+- JEPA world model solves contact-physics benchmark at 97% (interactive article)
+- Jensen Huang Just Gave Tesla Shareholders Reason to Worry About a SpaceX Merger
+- GitHub Changelog
+- Billing contact email verification is now available
+- New GitHub Apps and OAuth apps require expiring user tokens
+- Copilot usage metrics API adds user pull request activity
+- GitHub Copilot in VS Code, November 2026 releases
+- Repository code coverage view is now in public preview
+
+**Sabak:** Naya: AI-driven cyberattacks, TV viewing surveillance aur AI/world-model research headlines mein hain; saath hi Python ke liye local mutation testing aur flaky timing tests par practical reads hain.   Developers ke kaam ka: IPs ko blindly block karne ke bajay threat intel verify karo, privacy-conscious telemetry rakho, aur tests mein clock/timing assumptions check karo.   Baaki headlines—tick-borne meat allergy, AI ka darr, aur Tesla–SpaceX deal—tech ke human aur business context ke liye hain; JEPA benchmark ko interactive article se detail mein samjho.
