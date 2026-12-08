@@ -1254,3 +1254,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Repository code coverage view is now in public preview
 
 **Sabak:** - **GenSS** real-time path tracing ko generative supersampling se tez/saaf karne ki koshish hai; graphics aur ML devs ke liye latency–quality trade-offs dekhne layak hain.   - **DIY lab, 8080 disassembler, Pi 5 suspend-to-RAM, patent-free codecs**—sab hardware/software ke andar jhaankne ke projects hain; retro tooling, embedded systems aur media apps ke liye practical ideas mil sakte hain.   - **Ingram Content Group ki sale par chinta, Schiphol se chips ki chori, aur “Tiny WebGL Vector gfx”**—business risk, supply-chain security aur lightweight browser graphics teen alag signals hain; apne pro
+
+## 2026-12-08 — seekha (14 cheezein)
+
+- eBay Shuts Down GameStop's $100M Auction of the Game Informer Vault
+- Tornado Cash Users Pull 34,900 ETH After Ethereum Foundation Warning
+- Malicious Internet Design [video]
+- Fly.io Region Consolidation Take 2
+- First photos of space from NASA's Nancy Grace Roman telescope
+- The New Autodidacts: Lifelong Learning in the Age of MasterClass
+- Show HN: Hook and Cliff – which AI short-drama story lanes are growing this week
+- New York Times Co. To Buy Letterboxd for $330M
+- GitHub Changelog
+- Billing contact email verification is now available
+- New GitHub Apps and OAuth apps require expiring user tokens
+- Copilot usage metrics API adds user pull request activity
+- GitHub Copilot in VS Code, November 2026 releases
+- Repository code coverage view is now in public preview
+
+**Sabak:** Abhi ka mix: GameStop ka $100M Game Informer Vault auction eBay ne band kiya, NYT $330M mein Letterboxd khareed raha hai, aur Roman telescope ki pehli space photos saamne aayi hain.   Crypto side par Ethereum Foundation ki warning ke baad Tornado Cash users ne 34,900 ETH nikaale; Fly.io region consolidation aur “malicious internet design” bhi infrastructure/security ki taraf ishara karte hain.   Developer takeaway: platform risk, security warnings aur region architecture par nazar rakho; AI short-drama trends aur lifelong learning naye product ideas de sakte hain—Hook and Cliff wali story lane
