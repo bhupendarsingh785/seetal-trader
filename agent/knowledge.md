@@ -1273,3 +1273,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Repository code coverage view is now in public preview
 
 **Sabak:** Abhi ka mix: GameStop ka $100M Game Informer Vault auction eBay ne band kiya, NYT $330M mein Letterboxd khareed raha hai, aur Roman telescope ki pehli space photos saamne aayi hain.   Crypto side par Ethereum Foundation ki warning ke baad Tornado Cash users ne 34,900 ETH nikaale; Fly.io region consolidation aur “malicious internet design” bhi infrastructure/security ki taraf ishara karte hain.   Developer takeaway: platform risk, security warnings aur region architecture par nazar rakho; AI short-drama trends aur lifelong learning naye product ideas de sakte hain—Hook and Cliff wali story lane
+
+## 2026-12-08 — seekha (14 cheezein)
+
+- Ask HN: When will SSNs be depricated
+- I simulated 1.4M games to get Splendor off the shelf
+- What We Lost When Unix Won
+- Nvidia directors mull further delay in filing earnings report
+- The Great SiliConspiracy
+- Megaspeed linked exec charged with conspiring to divert Nvidia chips to China
+- Nvidia technology for Russia's nuclear weapons complex
+- OpenAI open-sources textGrain, a watermarking algorithm for AI-generated text
+- GitHub Changelog
+- Billing contact email verification is now available
+- New GitHub Apps and OAuth apps require expiring user tokens
+- Copilot usage metrics API adds user pull request activity
+- GitHub Copilot in VS Code, November 2026 releases
+- Repository code coverage view is now in public preview
+
+**Sabak:** SSNs ki future utility par sawaal, Unix ke trade-offs, aur silicon conspiracy jaise topics privacy, tech history aur chip geopolitics ki charcha dikha rahe hain.   Nvidia ke filings delay aur chips divert karne ke charges supply-chain, compliance aur geopolitics ke risks ko phir spotlight mein laate hain; Russia-related report bhi isi tension ko dikhati hai.   Developer takeaway: Splendor simulation se seekho ki large-scale experiments decisions sudhaar sakte hain; OpenAI ka open-source textGrain watermarking bhi AI content provenance ke naye tools de sakta hai.
