@@ -1292,3 +1292,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Repository code coverage view is now in public preview
 
 **Sabak:** SSNs ki future utility par sawaal, Unix ke trade-offs, aur silicon conspiracy jaise topics privacy, tech history aur chip geopolitics ki charcha dikha rahe hain.   Nvidia ke filings delay aur chips divert karne ke charges supply-chain, compliance aur geopolitics ke risks ko phir spotlight mein laate hain; Russia-related report bhi isi tension ko dikhati hai.   Developer takeaway: Splendor simulation se seekho ki large-scale experiments decisions sudhaar sakte hain; OpenAI ka open-source textGrain watermarking bhi AI content provenance ke naye tools de sakta hai.
+
+## 2026-12-09 — seekha (14 cheezein)
+
+- Show HN: A no-signup advent calendar your friend group fills in
+- RustBridge – Java and TypeScript to Rust
+- Can a rudderless Substack thrive in the AI era?
+- Reranking with Blitzrank and decision models
+- House National Defense Authorization Act to Contain Stop CSAM Act of 2026 [pdf]
+- The Linux keyring has no idea who's asking
+- Interoperable Context
+- Why It Took Four Months of Telemetry to Fix My Claude Code Setup
+- GitHub Changelog
+- Dependabot self-hosted runners will require Docker 23+
+- Dependabot alerts now pause on inactive repositories
+- Manage custom pattern dry runs via REST API
+- Secret scanning for GitHub Actions workflow logs is generally available
+- New Lightfield detector, fewer Google false positives
+
+**Sabak:** Naya: Blitzrank/decision models, interoperable context aur RustBridge jaise tools AI, ranking aur language migration ko naye angles se tackle kar rahe hain; Linux keyring ki identity-blindness security ka sawaal uthati hai.   Developer ke kaam ka: RustBridge polyglot teams ko migration me help kar sakta hai, telemetry waali Claude Code story debugging ka reminder hai, aur no-signup calendar ek seedha, low-friction product idea hai.   Baaki headlines—Substack ka AI-era future aur Stop CSAM Act—platform strategy aur policy ke signals hain; inhe track karo, par Act ke exact impact ke liye bill ki
