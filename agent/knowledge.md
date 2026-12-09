@@ -1311,3 +1311,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - New Lightfield detector, fewer Google false positives
 
 **Sabak:** Naya: Blitzrank/decision models, interoperable context aur RustBridge jaise tools AI, ranking aur language migration ko naye angles se tackle kar rahe hain; Linux keyring ki identity-blindness security ka sawaal uthati hai.   Developer ke kaam ka: RustBridge polyglot teams ko migration me help kar sakta hai, telemetry waali Claude Code story debugging ka reminder hai, aur no-signup calendar ek seedha, low-friction product idea hai.   Baaki headlines—Substack ka AI-era future aur Stop CSAM Act—platform strategy aur policy ke signals hain; inhe track karo, par Act ke exact impact ke liye bill ki
+
+## 2026-12-09 — seekha (14 cheezein)
+
+- What can we learn from the absurdity of Boltzmann brains?
+- Perseverance finds zebra-striped pyroxene grains in a Mars outcrop
+- Waymo is increasingly driving around with no passengers
+- Don't accept code contributions from phony personae
+- What India's DPDP Act Means for IT Organizations
+- Reprogramming Kernels for Rubin
+- Nano Banana 3: The surprisingly hard task of leaving a product alone
+- An offline computer fed through a webcam data diode
+- GitHub Changelog
+- Dependabot self-hosted runners will require Docker 23+
+- Dependabot alerts now pause on inactive repositories
+- Manage custom pattern dry runs via REST API
+- Secret scanning for GitHub Actions workflow logs is generally available
+- New Lightfield detector, fewer Google false positives
+
+**Sabak:** Naya kya hai: Mars rover ko zebra-striped mineral grains mile; Waymo bina passengers ke zyada chal rahi hai; aur DPDP Act, Rubin kernels, Nano Banana 3 aur webcam-based offline data transfer par naye angles aaye hain.   Badi seekh: Boltzmann brains reality aur probability par sawaal uthate hain, jabki fake contributor identities aur “product ko chhedte rehna” software teams ke practical risks dikhate hain.   Developer ke kaam ka: contributor identity verify karo, privacy/compliance ko design mein lao, target hardware ke liye kernels tune karo, aur offline systems mein data-flow ko dhyan se thr
