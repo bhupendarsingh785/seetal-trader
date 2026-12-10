@@ -1330,3 +1330,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - New Lightfield detector, fewer Google false positives
 
 **Sabak:** Naya kya hai: Mars rover ko zebra-striped mineral grains mile; Waymo bina passengers ke zyada chal rahi hai; aur DPDP Act, Rubin kernels, Nano Banana 3 aur webcam-based offline data transfer par naye angles aaye hain.   Badi seekh: Boltzmann brains reality aur probability par sawaal uthate hain, jabki fake contributor identities aur “product ko chhedte rehna” software teams ke practical risks dikhate hain.   Developer ke kaam ka: contributor identity verify karo, privacy/compliance ko design mein lao, target hardware ke liye kernels tune karo, aur offline systems mein data-flow ko dhyan se thr
+
+## 2026-12-10 — seekha (14 cheezein)
+
+- Compounding Pays: Why Your Personal AI Operating System Is Worth the Effort
+- Flat Data in Your App
+- Jira is down – 2026-DEC-10
+- AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months
+- Not every loyal user loves your product
+- Ask HN: How to Find Clients
+- UK Met Office: 2027 heading for a global temperature record
+- ThinkingCap: Qwen4-35B-A3B – up to 47% at comparable benchmark accuracy
+- GitHub Changelog
+- Work with Word, Excel and PowerPoint files in the GitHub Copilot app
+- Severity filters for GitHub Copilot code review
+- Dependabot self-hosted runners will require Docker 23+
+- Dependabot alerts now pause on inactive repositories
+- Manage custom pattern dry runs via REST API
+
+**Sabak:** Personal AI OS, app ke flat data patterns aur ThinkingCap ke Qwen4-35B-A3B jaise models — AI tooling aur data design dono tezi se badal rahe hain; Exa ki $500M funding search AI mein strong demand dikhati hai.   Jira outage yaad dilata hai ki dev workflow ke liye backups aur fallback tools rakho; loyal users bhi zaroori nahi product se khush hon, isliye feedback aur retention ko alag-alag dekho.   Kaam ki baat: apna repeatable AI workflow banao, data ko app ke use-case ke hisaab se model karo, aur client-finding ko skill ki tarah practice karo; climate record wali headline broader risk context
