@@ -1349,3 +1349,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Manage custom pattern dry runs via REST API
 
 **Sabak:** Personal AI OS, app ke flat data patterns aur ThinkingCap ke Qwen4-35B-A3B jaise models — AI tooling aur data design dono tezi se badal rahe hain; Exa ki $500M funding search AI mein strong demand dikhati hai.   Jira outage yaad dilata hai ki dev workflow ke liye backups aur fallback tools rakho; loyal users bhi zaroori nahi product se khush hon, isliye feedback aur retention ko alag-alag dekho.   Kaam ki baat: apna repeatable AI workflow banao, data ko app ke use-case ke hisaab se model karo, aur client-finding ko skill ki tarah practice karo; climate record wali headline broader risk context
+
+## 2026-12-11 — seekha (14 cheezein)
+
+- Teen mass murderer's ChatGPT messages show depths of AI's hostility to humanity
+- Are we ever gonna have open source AI?
+- Play Krillion Unlimited Online
+- Understanding AIs Morality
+- DOL publishes final H-1B wage rule
+- I built a BTC and ETH options simulator using Claude Code
+- Show HN: Underlay, Arch Linux full screen on a Mac without dual booting
+- Tall Order: Review of Illuminati: The History of a Conspiracy Theory
+- GitHub Changelog
+- Issue statuses and repository boards preview improvements
+- Programmatic tool calling in GitHub Copilot
+- Issue artifacts are now generally available
+- View and remove organization access to your npm packages
+- GitHub Desktop 4.0: Copilot-assisted and per-account commits
+
+**Sabak:** Naya: AI par safety/morality ki charcha, open-source access ka sawaal, aur Claude Code se BTC/ETH options simulator jaise hands-on projects saamne hain.   Developer ke kaam ka: Underlay Mac par dual boot ke bina Arch chalata hai; H-1B wage rule hiring plans ko affect kar sakta hai.   Baaki headlines—online game aur conspiracy-theory review—zyada general interest ki hain; AI-hostility wali story ko sensational headline samajhkar, asal context ke saath padho.
