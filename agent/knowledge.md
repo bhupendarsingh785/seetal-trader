@@ -1368,3 +1368,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - GitHub Desktop 4.0: Copilot-assisted and per-account commits
 
 **Sabak:** Naya: AI par safety/morality ki charcha, open-source access ka sawaal, aur Claude Code se BTC/ETH options simulator jaise hands-on projects saamne hain.   Developer ke kaam ka: Underlay Mac par dual boot ke bina Arch chalata hai; H-1B wage rule hiring plans ko affect kar sakta hai.   Baaki headlines—online game aur conspiracy-theory review—zyada general interest ki hain; AI-hostility wali story ko sensational headline samajhkar, asal context ke saath padho.
+
+## 2026-12-11 — seekha (14 cheezein)
+
+- CVE-2026-129481 – PHP-FPM unauthenticated RCE kit
+- Why Boeing Can't Make Wings Fast Enough to Keep Up with 737 MAX Orders
+- Show HN: Cut-the-grass, a free, fun, multiplayer incremental game
+- Twin Cyclones, Opposite Spin
+- Unlinkable inference: paying per chat with blind-signed vouchers
+- Show HN: AntiGravity Unreal Studio– Headless UE5.9 and Blender Bpy Agent Harness
+- The Search for MH370 Is Back On
+- Monius – Hand off the task you keep putting off
+- GitHub Changelog
+- Issue statuses and repository boards preview improvements
+- Programmatic tool calling in GitHub Copilot
+- Issue artifacts are now generally available
+- View and remove organization access to your npm packages
+- GitHub Desktop 4.0: Copilot-assisted and per-account commits
+
+**Sabak:** Security ka scene: PHP-FPM ke liye unauthenticated RCE kit headline mein hai—PHP deploy karte ho toh exposure aur patch status turant check karo.   Dev tooling mein headless UE5.9/Blender agent harness aur blind-signed vouchers dikhate hain ki automation ke saath privacy-friendly pay-per-use bhi explore ho raha hai.   Baaki headlines—Boeing, cyclones, MH370, aur procrastination app—tech se pare hain; “Cut-the-grass” multiplayer game ek chhota indie-build inspiration ho sakta hai.
