@@ -1387,3 +1387,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - GitHub Desktop 4.0: Copilot-assisted and per-account commits
 
 **Sabak:** Security ka scene: PHP-FPM ke liye unauthenticated RCE kit headline mein hai—PHP deploy karte ho toh exposure aur patch status turant check karo.   Dev tooling mein headless UE5.9/Blender agent harness aur blind-signed vouchers dikhate hain ki automation ke saath privacy-friendly pay-per-use bhi explore ho raha hai.   Baaki headlines—Boeing, cyclones, MH370, aur procrastination app—tech se pare hain; “Cut-the-grass” multiplayer game ek chhota indie-build inspiration ho sakta hai.
+
+## 2026-12-12 — seekha (14 cheezein)
+
+- AI leaders say they want transparency – compute is a metric to start with
+- How Bluesky and the AT Protocol Work
+- MediaTek's closed Wi-Fi driver can skip WPA2 and WPA3 checks
+- Fido Certified Products Directory
+- Show HN: Chayan – jobs read straight from company career pages (131 countries)
+- We Need Data Transparency
+- From MLIR Primitives to LLVM Commit Access
+- The Skynet-O-Meter is much calmer today. Can you find the easter Egg?
+- GitHub Changelog
+- GPT-6.3 Astra in GitHub Copilot
+- Improvements to GitHub Copilot usage reporting
+- Issue statuses and repository boards preview improvements
+- Programmatic tool calling in GitHub Copilot
+- Issue artifacts are now generally available
+
+**Sabak:** AI transparency par compute ek shuruaati metric ban raha hai; Bluesky/AT Protocol decentralised social ka architecture samjhata hai, aur MLIR se LLVM commit access tak ka safar compiler ecosystem mein contribution ka raasta dikhata hai.   Security side par MediaTek Wi‑Fi driver WPA2/WPA3 checks bypass kar sakta hai—affected devices aur patches check karo; FIDO directory certified products dhoondhne mein kaam aati hai.   Developers ke liye: Chayan 131 countries ki company career pages se jobs laata hai, data transparency par zor badh raha hai, aur Skynet-O-Meter ke Easter egg ko dhoondhna bonus
