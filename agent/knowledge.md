@@ -1425,3 +1425,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Programmatic tool calling in GitHub Copilot
 
 **Sabak:** Naya scene: Rust ka 2.76 MB IEM companion, compile-time memory-safe C/C++, aur HID ke through sub-1ms HIL—chhote, fast aur safer tools par focus hai.   AI side par WanMint video shots aur per-second API cost plan karta hai; Codex + Claude Code ko saath chalane ka workflow bhi aa raha hai.   Developer takeaway: verification, latency aur cost ko design ke start se measure karo; aur 97 KB HTML jaisi demos ya editor ke future par nazar rakho—constraints creativity badhate hain.
+
+## 2026-12-13 — seekha (14 cheezein)
+
+- The street finds its own uses for things
+- Alan's conservative countdown to AGI reaches 100%
+- Binge drinking is the one unhealthy habit that rises with income
+- Show HN: MyDay · like a step counter, but for your time (Mac, iPhone, on-device)
+- Going Founder Mode on Cancer
+- Running local models to triage Kubernetes incidents on air-gapped clusters
+- Flappy Bird Nightmare Edition
+- Show HN: Nietzsche's eternal recurrence argument, checked in Lean 4
+- GitHub Changelog
+- Decision models in GitHub Copilot
+- GPT-6.3 Astra in GitHub Copilot
+- Improvements to GitHub Copilot usage reporting
+- Issue statuses and repository boards preview improvements
+- Programmatic tool calling in GitHub Copilot
+
+**Sabak:** Naya: local AI ab air-gapped Kubernetes incidents triage kar raha hai; MyDay time-track karta hai, aur Nietzsche ka argument Lean 4 mein verify hua.   Developer takeaway: privacy-first, offline tools aur formal verification practical use-cases hain—AI ko bhi incident response mein deploy kiya ja raha hai.   Baaki headlines yaad dilati hain: tech ka jugaad unexpected hota hai, AGI countdown shayad tongue-in-cheek hai, aur Flappy Bird ab nightmare fuel bhi ban sakta hai.
