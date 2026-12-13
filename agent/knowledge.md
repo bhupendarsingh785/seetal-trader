@@ -1406,3 +1406,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Issue artifacts are now generally available
 
 **Sabak:** AI transparency par compute ek shuruaati metric ban raha hai; Bluesky/AT Protocol decentralised social ka architecture samjhata hai, aur MLIR se LLVM commit access tak ka safar compiler ecosystem mein contribution ka raasta dikhata hai.   Security side par MediaTek Wi‑Fi driver WPA2/WPA3 checks bypass kar sakta hai—affected devices aur patches check karo; FIDO directory certified products dhoondhne mein kaam aati hai.   Developers ke liye: Chayan 131 countries ki company career pages se jobs laata hai, data transparency par zor badh raha hai, aur Skynet-O-Meter ke Easter egg ko dhoondhna bonus
+
+## 2026-12-13 — seekha (14 cheezein)
+
+- Jericho Falls – 2.76 MB formally verified Rust companion app for Moondrop iems
+- How A soil microbe defends itself in a toxin-filled environment
+- Show HN: WanMint – plan 45s AI video shots and compare per-second API costs
+- Codex skill for Claude Code: how to use both AI coding agents together
+- Memory safe C and C++, checked at compile time
+- HIL through HID with sub 1ms latency
+- The Future of Editors
+- A Dreamy Underwater World, in a 97 KB HTML File
+- GitHub Changelog
+- Decision models in GitHub Copilot
+- GPT-6.3 Astra in GitHub Copilot
+- Improvements to GitHub Copilot usage reporting
+- Issue statuses and repository boards preview improvements
+- Programmatic tool calling in GitHub Copilot
+
+**Sabak:** Naya scene: Rust ka 2.76 MB IEM companion, compile-time memory-safe C/C++, aur HID ke through sub-1ms HIL—chhote, fast aur safer tools par focus hai.   AI side par WanMint video shots aur per-second API cost plan karta hai; Codex + Claude Code ko saath chalane ka workflow bhi aa raha hai.   Developer takeaway: verification, latency aur cost ko design ke start se measure karo; aur 97 KB HTML jaisi demos ya editor ke future par nazar rakho—constraints creativity badhate hain.
