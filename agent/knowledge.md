@@ -1444,3 +1444,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Programmatic tool calling in GitHub Copilot
 
 **Sabak:** Naya: local AI ab air-gapped Kubernetes incidents triage kar raha hai; MyDay time-track karta hai, aur Nietzsche ka argument Lean 4 mein verify hua.   Developer takeaway: privacy-first, offline tools aur formal verification practical use-cases hain—AI ko bhi incident response mein deploy kiya ja raha hai.   Baaki headlines yaad dilati hain: tech ka jugaad unexpected hota hai, AGI countdown shayad tongue-in-cheek hai, aur Flappy Bird ab nightmare fuel bhi ban sakta hai.
+
+## 2026-12-14 — seekha (14 cheezein)
+
+- Show HN: Apogee, Star Wars inspired game in 2 hours using Astra 6.3
+- Dario Amodei: The 60 Minutes Interview
+- Neo-Medieval Music
+- HashiCorp – Status on the Incident - Customer Discussion
+- Company programming languages win. Hobby ones last
+- Agents went mainstream in 2026. Do you know which ones are calling you?
+- Deutschlands Stromnetz Live
+- UK accuses Russia of launching major cyber-attack on energy sector
+- GitHub Changelog
+- Decision models in GitHub Copilot
+- GPT-6.3 Astra in GitHub Copilot
+- Improvements to GitHub Copilot usage reporting
+- Issue statuses and repository boards preview improvements
+- Programmatic tool calling in GitHub Copilot
+
+**Sabak:** Astra 6.3 se 2 ghante mein Star Wars-style game bana, agents mainstream ho gaye, aur real-world cyber-attacks/energy incidents bhi headlines mein hain.   Developer ke liye signal: AI agents aur rapid prototyping kaafi tez ho rahe hain—par agent permissions, dependency aur incident monitoring ko bhi seriously lo.   Programming languages par takeaway: companies ke tools kaam chalate hain, hobby languages naye ideas zinda rakhti hain; dono se seekhne layak kuch hai.
