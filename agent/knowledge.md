@@ -1463,3 +1463,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Programmatic tool calling in GitHub Copilot
 
 **Sabak:** Astra 6.3 se 2 ghante mein Star Wars-style game bana, agents mainstream ho gaye, aur real-world cyber-attacks/energy incidents bhi headlines mein hain.   Developer ke liye signal: AI agents aur rapid prototyping kaafi tez ho rahe hain—par agent permissions, dependency aur incident monitoring ko bhi seriously lo.   Programming languages par takeaway: companies ke tools kaam chalate hain, hobby languages naye ideas zinda rakhti hain; dono se seekhne layak kuch hai.
+
+## 2026-12-15 — seekha (14 cheezein)
+
+- Burnham plans to embed AI across UK public services and economy
+- Open-weight models are a powerful check on market leaders
+- Evidence from Scaling Agents at Anthropic
+- Memory price relief could arrive in early 2027 as device demand slumps
+- Show HN: Metafy – Give URLs the preview they deserve
+- The way I see it, one agent is like one neuron or group of neurons
+- Most of Us Are GPU Poor, but We Try Not to Lose Hope
+- Seven weather regimes, all year round
+- GitHub Changelog
+- npm to end direct publishing with bypass-2FA tokens
+- Package firewall now supports Python packages
+- Decision models in GitHub Copilot
+- GPT-6.3 Astra in GitHub Copilot
+- Improvements to GitHub Copilot usage reporting
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
