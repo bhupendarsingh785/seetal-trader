@@ -1482,3 +1482,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Improvements to GitHub Copilot usage reporting
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-16 — seekha (14 cheezein)
+
+- Constant-Time Dynamic Dictionaries Need Randomness
+- Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs
+- Nvidia stock halves from October's record high
+- 0x026 – Semantic Layers
+- macOS 27.2 on a Raspberry Pi 5 (bare metal) [video]
+- The Superpowers plugin is probably making your AI coding agent worse
+- I Don't Want to Brag but I Solved Cell Phones in the Classroom
+- Changes to Vanta's Team
+- GitHub Changelog
+- Secret scanning adds detectors for Datadog and Siemens
+- On-demand secret scanning expands to VS Code Chat
+- GitHub Copilot models deprecated on December 14, 2026
+- Kimi K3.1 Pro is now available in GitHub Copilot
+- GitHub Enterprise Cloud with data residency in India and Brazil is generally available
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
