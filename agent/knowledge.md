@@ -1514,3 +1514,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Kimi K3.1 Pro is now available in GitHub Copilot
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-16 — seekha (14 cheezein)
+
+- Faster Program Loading on Linux
+- The Future of AI Billing: How Metering and Billing Will Work in 2027
+- NTSB Preliminary Report: Crash of Learjet 60
+- I don't want your goddamn Claude output
+- TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas
+- Vektor 2.0.14: Desk Reader and Coder Improvements
+- Ask HN: What are you using as the gym for your brain?
+- No Flat Ground: urban downhill bike racing in browser
+- GitHub Changelog
+- GitHub CLI: Expiring tokens by default for new sign-ins
+- Enterprise teams now support up to 15,000 members
+- Assign code scanning alerts to agentic autofix via REST API
+- MCP Apps in the GitHub Copilot app
+- New IP ranges for GitHub Enterprise Importer
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
