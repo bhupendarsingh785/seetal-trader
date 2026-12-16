@@ -1501,3 +1501,16 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - GitHub Enterprise Cloud with data residency in India and Brazil is generally available
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-16 — seekha (8 cheezein)
+
+- GitHub Changelog
+- New IP ranges for GitHub Enterprise Importer
+- Download GitHub Enterprise Server licenses with the REST API
+- Weekly scheduled AI scans for repositories
+- Secret scanning adds detectors for Datadog and Siemens
+- On-demand secret scanning expands to VS Code Chat
+- GitHub Copilot models deprecated on December 14, 2026
+- Kimi K3.1 Pro is now available in GitHub Copilot
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
