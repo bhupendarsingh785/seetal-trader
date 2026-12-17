@@ -1533,3 +1533,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - New IP ranges for GitHub Enterprise Importer
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-17 — seekha (14 cheezein)
+
+- Meta Brain Perception Decoder
+- Show HN: Rebrab – A free, open-source menu bar manager for Mac
+- Show HN: Mist – faster than Basalt, smarter than Jev (strings attached)
+- Anna's Archive shuts down following suspected enforcement action
+- Project Maya – Run Larger LLMs on Smaller GPUs
+- Show HN: Vitals – a budget that works per paycheck and gives you one number
+- Xkcd #3338 – Internet Friends
+- The legalisation of psychedelic drugs offers potential–and pitfalls
+- GitHub Changelog
+- GitHub Copilot is now generally available in Xcode
+- GitHub CLI: Expiring tokens by default for new sign-ins
+- Enterprise teams now support up to 15,000 members
+- Assign code scanning alerts to agentic autofix via REST API
+- MCP Apps in the GitHub Copilot app
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
