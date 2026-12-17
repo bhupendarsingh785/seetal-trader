@@ -1571,3 +1571,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - MCP Apps in the GitHub Copilot app
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-17 — seekha (14 cheezein)
+
+- Does AI have a 3D printing problem?
+- Show HN: A Game Hidden in a Song
+- Parking.sg security incident: How did it happen?
+- Diverting attacker agents into a fake GPU cluster
+- Ask HN: Is Anthropic the Paul Atreides of AI?
+- Worm Cargo – Future package shipping / logistics without cargo sorting hubs
+- The day mathematics changed: the AI crisis [video]
+- Michael Burry Calls Palantir 'A Bubble Stock with a Cult Following'
+- GitHub Changelog
+- Customize GitHub Copilot in the cloud with dotfiles
+- Secret risk assessments now show enterprise public leaks
+- GitHub Code Quality checks billing before you enable it
+- GitHub Copilot is now generally available in Xcode
+- GitHub CLI: Expiring tokens by default for new sign-ins
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
