@@ -1552,3 +1552,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - MCP Apps in the GitHub Copilot app
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-17 — seekha (14 cheezein)
+
+- Show HN: Swipe Street – Ad-free sliding puzzle game (iOS)
+- Cheap adapters turn batteries you own into router backups
+- Show HN: ParfumTracker – Track fragrance prices across the US and pay less
+- LG TV firmware suggests performance tuned for reviews site
+- Myths of maths: The four colour theorem
+- Oracle24Shell by Xint
+- Researchers Create Self-Replicating Seedbox in Quest for Decentralized Democracy
+- AI Pentest Agents Are Now Running Supply Chain Attacks
+- GitHub Changelog
+- GitHub Copilot is now generally available in Xcode
+- GitHub CLI: Expiring tokens by default for new sign-ins
+- Enterprise teams now support up to 15,000 members
+- Assign code scanning alerts to agentic autofix via REST API
+- MCP Apps in the GitHub Copilot app
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
