@@ -1,14 +1,9 @@
 {
   "paused": false,
-  "learn_count": 88,
-  "last_learn": "2026-12-18T17:10:28Z",
+  "learn_count": 89,
+  "last_learn": "2026-12-18T21:28:07Z",
   "score": 100,
   "history": [
-    {
-      "at": "2026-11-25T03:53:28Z",
-      "headlines": 14,
-      "sabak": true
-    },
     {
       "at": "2026-11-25T16:32:33Z",
       "headlines": 14,
@@ -251,6 +246,11 @@
     },
     {
       "at": "2026-12-18T17:10:28Z",
+      "headlines": 14,
+      "sabak": true
+    },
+    {
+      "at": "2026-12-18T21:28:07Z",
       "headlines": 14,
       "sabak": true
     }

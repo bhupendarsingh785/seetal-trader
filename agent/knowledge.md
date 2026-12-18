@@ -1647,3 +1647,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - List GitHub Code Quality findings with the GitHub MCP server
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-18 — seekha (14 cheezein)
+
+- Show HN: Niblings – a voice AI agent like Muse Charm, running on a $29 puck
+- How many neurons does a model use to store someone's birthday?
+- Astronomers Discover Most Chemically Pristine Galaxy Ever Observed
+- Progressive web apps are great for deploying some kinds of software
+- Flock to Delete Records That Show What Cops Use Flock For
+- Two in three Quebec theses published in 2026 carry generative-AI vocabulary
+- I'm Coming with You
+- Tangled private repositories in public beta
+- GitHub Changelog
+- GitHub Copilot models deprecated on December 18, 2026
+- GitHub Apps now trust Actions workflows as credentials
+- Gemini Helium in GitHub Copilot
+- AI Scan adds alerts for weak and classical cryptography
+- Separate policy for Copilot in GitHub Mobile
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
