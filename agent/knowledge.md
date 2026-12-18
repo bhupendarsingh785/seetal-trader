@@ -1590,3 +1590,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - GitHub CLI: Expiring tokens by default for new sign-ins
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-18 — seekha (14 cheezein)
+
+- The year AI blindsided math [video]
+- Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act
+- Great Minds Shouldn't Think Alike: Why AI Needs Many Ways of Learning
+- Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search
+- Joli OS (born 2010, died 2011)
+- A Dashboard in a URL
+- Running integrated assessment models in the cloud
+- I made a traceroute visualizer using RIPE Atlas data
+- GitHub Changelog
+- List GitHub Code Quality findings with the GitHub MCP server
+- Rerun checks and manage reviews from pull request Overview
+- Customize GitHub Copilot in the cloud with dotfiles
+- Secret risk assessments now show enterprise public leaks
+- GitHub Code Quality checks billing before you enable it
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
