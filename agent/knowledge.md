@@ -1628,3 +1628,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Customize GitHub Copilot in the cloud with dotfiles
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-18 — seekha (14 cheezein)
+
+- Toyota Taught the World Manufacturing and Is Now Taking Lessons in China
+- Interaction Playground by Thinking Machines
+- How We Built Intelligent UI in ChatGPT
+- The Austerity Economy Is Coming
+- The AI Interface Mess
+- Show HN: Formal Verification for TypeScript
+- Show HN: Quill – drafts the recap, SOW and deck from your client calls
+- EVs outsell gas vehicles in China over one year
+- GitHub Changelog
+- AI Scan adds alerts for weak and classical cryptography
+- Separate policy for Copilot in GitHub Mobile
+- Corrected VS Code agent counts in Copilot usage metrics
+- GitHub Copilot app versions now available in the usage metrics API
+- List GitHub Code Quality findings with the GitHub MCP server
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
