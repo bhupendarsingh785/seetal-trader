@@ -1609,3 +1609,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - GitHub Code Quality checks billing before you enable it
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-18 — seekha (14 cheezein)
+
+- Dunkelflaute: Why cloudy, windless weather is a challenge for renewables
+- Show HN: GLSL-transitions – Copy-paste WebGL and GLSL transition gallery
+- Show HN: Fredrin.com – The Multiplayer Software Factory
+- Pattern Matching for C++29
+- Lies, Damned Lies, and AI Benchmarks
+- Oxford study on seabirds uncovers potential maritime surveillance technique
+- Compressing Wikipedia with XOR, Popcount and SDOT
+- Show HN: VibeHardware – Create a hardware in AR in realtime using voice
+- GitHub Changelog
+- Corrected VS Code agent counts in Copilot usage metrics
+- GitHub Copilot app versions now available in the usage metrics API
+- List GitHub Code Quality findings with the GitHub MCP server
+- Rerun checks and manage reviews from pull request Overview
+- Customize GitHub Copilot in the cloud with dotfiles
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
