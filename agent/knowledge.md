@@ -1666,3 +1666,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Separate policy for Copilot in GitHub Mobile
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-19 — seekha (14 cheezein)
+
+- Ask HN: How can one help improve open models?
+- Ask HN: What do you do with your time now?
+- What Was AlphaFold?
+- The Prediction Market Paradox
+- Birds Are Dying. Clues Point to El Niño
+- Chess captured the NHL and became the league's hottest locker room obsession
+- Young people's mental health is improving – why?
+- May I Watch at Least?
+- GitHub Changelog
+- GitHub Copilot models deprecated on December 18, 2026
+- GitHub Apps now trust Actions workflows as credentials
+- Gemini Helium in GitHub Copilot
+- AI Scan adds alerts for weak and classical cryptography
+- Separate policy for Copilot in GitHub Mobile
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
