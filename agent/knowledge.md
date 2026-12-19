@@ -1698,3 +1698,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - GitHub Copilot app versions now available in the usage metrics API
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-19 — seekha (14 cheezein)
+
+- Open Problems in History
+- Show HN: ClimaGrid – Open-source weather risk analysis for power grids
+- Lean-Verified Backprop for PyTorch
+- Linux in the Land of LLMs – Greg Kroah-Hartman
+- Edible "battery noodles" used to power implants
+- Show HN: PicTempo – Turn photos into an MP4 slideshow in the browser
+- Show HN: MyEnhancer – AI photo enhancer with daily free credits
+- Show HN: Last Copy – the library from my novel, real code with a deliberate flaw
+- GitHub Changelog
+- GitHub Copilot models deprecated on December 18, 2026
+- GitHub Apps now trust Actions workflows as credentials
+- Gemini Helium in GitHub Copilot
+- AI Scan adds alerts for weak and classical cryptography
+- Separate policy for Copilot in GitHub Mobile
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
