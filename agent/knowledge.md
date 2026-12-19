@@ -1717,3 +1717,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Separate policy for Copilot in GitHub Mobile
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-19 — seekha (14 cheezein)
+
+- We recheck the images, data and calculations behind published research
+- Scaling LLM Context Up to 10M Tokens with Latent Sparse Attention
+- Show HN: I build RSS alternative with signatures and public edit history
+- Rawatta – 2x faster VGGT 3D reconstruction, training-free, in Rust and CUDA
+- P vs. NP and the Five Worlds
+- Agent security is just security
+- Meta Answered Anna's Archive's Call for Seeders, Rightsholders Say
+- Contrastive Moe Surgery on Qwen4-35B-A3B (16 GiB Q6_K, 393K Ctx on 24GB GPU)
+- GitHub Changelog
+- GitHub Copilot models deprecated on December 18, 2026
+- GitHub Apps now trust Actions workflows as credentials
+- Gemini Helium in GitHub Copilot
+- AI Scan adds alerts for weak and classical cryptography
+- Separate policy for Copilot in GitHub Mobile
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
