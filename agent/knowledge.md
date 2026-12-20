@@ -1755,3 +1755,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Separate policy for Copilot in GitHub Mobile
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-20 — seekha (14 cheezein)
+
+- Show HN: Token Purchasing Parity- a Big Mac Index for AI Lab Credits
+- Computing matmul with exponent 9/4
+- Catching crumbs from the table: metahuman science (Chiang, 2000) [pdf]
+- Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s
+- Ruby 4.1 Is the Most Memory Efficient Version of Ruby
+- Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip
+- Show HN: Par – run many shell commands in one agent tool call, ~98% fewer tokens
+- Show HN: Color Matching Game – How accurately can you mix colors by eye?
+- GitHub Changelog
+- GitHub Copilot models deprecated on December 18, 2026
+- GitHub Apps now trust Actions workflows as credentials
+- Gemini Helium in GitHub Copilot
+- AI Scan adds alerts for weak and classical cryptography
+- Separate policy for Copilot in GitHub Mobile
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
