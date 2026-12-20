@@ -1793,3 +1793,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Separate policy for Copilot in GitHub Mobile
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-20 — seekha (14 cheezein)
+
+- A fully programmable, zero-trust network
+- A diary of my last year and a half with LLMs
+- We checked the token-savings claims in 52 submissions to an AI cost list
+- The End of Anna's Archive
+- 42% of tested websites with 'reject all' cookies option still loaded tracking
+- Typeface Choice Affects How Quickly, Accurately Drivers Read In-Car Screens
+- Ask HN: Best Payment gateway for my SaaS app to accept Int. Payment in India
+- Lavazza's websites were infected and serving an iPhone exploit kit
+- GitHub Changelog
+- GitHub Copilot models deprecated on December 18, 2026
+- GitHub Apps now trust Actions workflows as credentials
+- Gemini Helium in GitHub Copilot
+- AI Scan adds alerts for weak and classical cryptography
+- Separate policy for Copilot in GitHub Mobile
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
