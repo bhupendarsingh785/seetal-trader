@@ -1812,3 +1812,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Separate policy for Copilot in GitHub Mobile
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-20 — seekha (14 cheezein)
+
+- Show HN: SF Rush 2049 with online multiplayer play
+- Show HN: StableBar – A native macOS menu bar with themes and dynamic profiles
+- Quest Diagnostics breach exposes health data of 2.45M patients
+- Braniac – learn to code while Claude writes code
+- It is possible to run PS2 games on iPadOS/iOS
+- Interactive dioramas, escape-time fractals and procedural sound
+- What Is Transcoding? Essential Basics Every Developer Should Know
+- How the carrier snail carefully dresses itself
+- GitHub Changelog
+- GitHub Copilot models deprecated on December 18, 2026
+- GitHub Apps now trust Actions workflows as credentials
+- Gemini Helium in GitHub Copilot
+- AI Scan adds alerts for weak and classical cryptography
+- Separate policy for Copilot in GitHub Mobile
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
