@@ -1774,3 +1774,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Separate policy for Copilot in GitHub Mobile
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-20 — seekha (14 cheezein)
+
+- Second Google engineer resigns publicly amid AI concerns
+- Show HN: AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)
+- Boring Bundler
+- Would you use a Git commit splitter that never touches your live repo?
+- 2026 LLVM Dev Meeting: Thr Future of Compilers in the Age of AI
+- The state of mathematics and AI [video]
+- Show HN: Api2mcp-lite – OpenAPI spec to an MCP server, one stdlib file
+- Sellafield nuclear waste dump cleanup cost jumps £40B in a year
+- GitHub Changelog
+- GitHub Copilot models deprecated on December 18, 2026
+- GitHub Apps now trust Actions workflows as credentials
+- Gemini Helium in GitHub Copilot
+- AI Scan adds alerts for weak and classical cryptography
+- Separate policy for Copilot in GitHub Mobile
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
