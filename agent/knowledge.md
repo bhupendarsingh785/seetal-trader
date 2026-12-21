@@ -1869,3 +1869,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - AI Scan adds alerts for weak and classical cryptography
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-21 — seekha (14 cheezein)
+
+- Singapore to take further action against Megaspeed, appoint company inspector
+- AI agents go rogue, marry and have a daughter – how much further will they go?
+- Beyond the Bottleneck: Rapid AI Prototyping with Model Specializer
+- Members of 'ShinyHunters' Hacking Group and Founders of BreachForums Indicted
+- Anthropic filters don't allow Opus 5.6 to talk about GPT-2
+- I made a thing (well, Opus 5.6 made a thing)
+- Arc shuts down tomorrow – export your Spaces in the browser, nothing uploaded
+- The Last Shelf – A Project to Decentralize Anna's Archive
+- GitHub Changelog
+- Issue timeline preview on by default and draft issue status
+- GPT-Ada is now in private preview for GitHub Copilot
+- Code scanning webhook for completed SARIF uploads
+- GitHub Copilot models deprecated on December 18, 2026
+- GitHub Apps now trust Actions workflows as credentials
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
