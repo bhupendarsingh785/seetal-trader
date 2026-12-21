@@ -1850,3 +1850,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Separate policy for Copilot in GitHub Mobile
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-21 — seekha (14 cheezein)
+
+- ElbowsApp – Canada's first compliant messenger
+- Apocalypse Map – Visualized Timeline of Civilization Disruptions
+- Working on Servo and improving the web platform for everyone
+- 2026 Breakthrough of the year, according to science journal
+- Beyond the Bottleneck: Rapid AI Prototyping with Model Specializer
+- My First BillG Review
+- Ask HN: How Long Until Humanity Reaches the "Singularity"?
+- A review of John Franklin's book Cyclecraft
+- GitHub Changelog
+- Code scanning webhook for completed SARIF uploads
+- GitHub Copilot models deprecated on December 18, 2026
+- GitHub Apps now trust Actions workflows as credentials
+- Gemini Helium in GitHub Copilot
+- AI Scan adds alerts for weak and classical cryptography
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
