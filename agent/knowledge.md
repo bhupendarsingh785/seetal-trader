@@ -1831,3 +1831,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Separate policy for Copilot in GitHub Mobile
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-21 — seekha (14 cheezein)
+
+- How I made a custom game engine and released my first indie game [video]
+- Anthropic turned out to be worse than OpenAI after all
+- Show HN: 108-Lecture ML Book with 53k MathML and 165 Figures in 1 Offline HTML
+- Crowdoodle – Daily Drawing Game
+- Rewrite Everything – help rewrite all of software in a verifiable language
+- Goodbye, Anthropic
+- Reducing Insider Risk at Frontier AI Labs
+- From Modern Alchemy to a New Renaissance – MCC (1986) [pdf]
+- GitHub Changelog
+- GitHub Copilot models deprecated on December 18, 2026
+- GitHub Apps now trust Actions workflows as credentials
+- Gemini Helium in GitHub Copilot
+- AI Scan adds alerts for weak and classical cryptography
+- Separate policy for Copilot in GitHub Mobile
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
