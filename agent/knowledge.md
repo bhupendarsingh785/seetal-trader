@@ -1907,3 +1907,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Code scanning webhook for completed SARIF uploads
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-22 — seekha (14 cheezein)
+
+- Ask HN: Any way we could have an alternative, non-AI frontpage?
+- "LLM-unassisted development for PostgreSQL is no longer viable"
+- AI learns to fly a car (Deep Reinforcement Learning) [video]
+- Why do French men pee on the street? [video]
+- Proton Translate, a private way to translate across 75 languages
+- Show HN: Celpix – Local-only browser sprite sheet tools and FNF XML converter
+- Big Ideas 2027: Part 1
+- US tells Europe: Make a security deal with Putin or we won't protect Ukraine
+- GitHub Changelog
+- Email notification fixes on github.com
+- Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot
+- Issue timeline preview on by default and draft issue status
+- GPT-Ada is now in private preview for GitHub Copilot
+- Code scanning webhook for completed SARIF uploads
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
