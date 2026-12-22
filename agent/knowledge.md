@@ -1926,3 +1926,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Code scanning webhook for completed SARIF uploads
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-22 — seekha (14 cheezein)
+
+- Reflection AI opens access to Beam 2.0 Base for custom post-trained models
+- $ANT is not evil, it's just enshittification
+- 17 years of commits, animated: before and after AI
+- Unflattening a singleton array to one with (2^63-1)^2 elements
+- Local Markov Models
+- SlipHaul – pay-per-use trucking paperwork, also callable by AI agents
+- MiniMax H3 video inference from 30 s to 2.7 s, end to end
+- Are People in Bad Moods Nicer?
+- GitHub Changelog
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+- Email notification fixes on github.com
+- Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot
+- Issue timeline preview on by default and draft issue status
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
