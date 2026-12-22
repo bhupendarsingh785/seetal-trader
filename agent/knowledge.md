@@ -1888,3 +1888,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - GitHub Apps now trust Actions workflows as credentials
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-22 — seekha (14 cheezein)
+
+- Anthropic and Opus 5.6 safeguards block researching your own family tree
+- Cline: Open-source AI coding agent for VS Code
+- Apple has a private CSS property to add Liquid Glass effects to web content
+- Why Claude is slower then Codex at WoW
+- Higgsfield Anime Studio: Short Story to Anime Video
+- AICL – Copyleft against closed AI: share weights or data
+- Show HN: Map of Wikipedia articles mentioning a New York City address
+- California sues DraftKings, accuses it of running illegal sports gambling
+- GitHub Changelog
+- Email notification fixes on github.com
+- Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot
+- Issue timeline preview on by default and draft issue status
+- GPT-Ada is now in private preview for GitHub Copilot
+- Code scanning webhook for completed SARIF uploads
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
