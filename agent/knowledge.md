@@ -1964,3 +1964,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Issue timeline preview on by default and draft issue status
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-23 — seekha (14 cheezein)
+
+- Old Cars and the Analog Resistance [video]
+- Show HN: I gave Claude Code a long-term memory and a jawline
+- Ask HN: What an active local forum that you still check from time to time?
+- Ideas are worth nothing? Is anything worth anything with AI?
+- Meta Launches Muse Network
+- Honey (I Shrunk the AI)
+- GamepadMouseBar: 144Hz controller mouse and PS5-style keyboard for macOS
+- Show HN: VPI-Dark – Zero-disk POSIX mlock() burn-after-read secret CLI
+- GitHub Changelog
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+- Email notification fixes on github.com
+- Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot
+- Issue timeline preview on by default and draft issue status
+
+**Sabak:** Here’s a quick Hinglish lesson straight from the tech headlines. I’ve broken down what’s new and why a developer might want to care, all in three lines.  **1. Old Cars and the Analog Resistance [video]** **Kya naya hai:** Yeh video purani gaadiyan aur unki mechanical technology ko leke bane hue prerna ka combination lagta hai—bas ek nostalgic trip jo modern digitized duniya ko yaad dilata hai. **Developer ka kaam:** Agar aap hardware ya interaction design mein hain, to yeh reminder hai ki baaki rehne wale 'analog' experiences kitne powerful ho sakte hain agar unhe smart technology ke saath mil
