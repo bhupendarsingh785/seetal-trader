@@ -1945,3 +1945,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Issue timeline preview on by default and draft issue status
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-23 — seekha (14 cheezein)
+
+- OpenCode Mobile
+- Files: Epstein Death Notice Drafted 1 Day Early [video]
+- Set Theory and Math Philosophy
+- Flock will continue letting Texas law enforcement agencies use cameras for free
+- Ten LLMs quote p(doom) blind every hour, then argue after the close
+- South Korea's largest Bitcoin treasury firm quits BTC as new owner steps in
+- 'Why We Can't Have Nice Things,' by Nicholas Bagley
+- Cloudflare's Responsible AI page stops saying they don't train LLMs on your data
+- GitHub Changelog
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+- Email notification fixes on github.com
+- Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot
+- Issue timeline preview on by default and draft issue status
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
