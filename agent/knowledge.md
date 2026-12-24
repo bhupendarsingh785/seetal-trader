@@ -2002,3 +2002,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-24 — seekha (14 cheezein)
+
+- Show HN: Open Voice Harness, talk to your coding agents from your phone
+- Study may explain how the adult brain can learn new information quickly
+- Musk's SpaceX says it restricted Starlink in Ukraine over drone use
+- OpenAI: Sound System Card
+- Journal's investigation finds modern text in images from mid-20th century
+- NumPy QuadDType: portable and fast quadruple precision
+- I'm a Junior Dev
+- OpenAncestry: Free, open family records for agents
+- GitHub Changelog
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+- Email notification fixes on github.com
+- Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot
+
+**Sabak:** Top headlines dekh kar lag raha hai ke tech world thoda aur "kaabil" (capable) ho raha hai, ya bas features bhaari ho rahi hain. Chaliye, headline ko samajhte hain aur uske "groot" (main point) aur developer ke perspective ko samajhte hain:  **1. Show HN: Open Voice Harness** *   **Kya naya?** Tumhare coding agents (jaise Cursor, Claude ya Kiro) se baat karna, lekin woh aapke phone se. Matlab, aap keyboard ya IDE se door bhi hon, lekin code "baat kar sakte hain." *   **Developer ka kaam:** Bahut acche liye. Agar aap remote location par ya travel kar rahe hon, toh coding ka "flow" break nahi ho
