@@ -1983,3 +1983,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Issue timeline preview on by default and draft issue status
 
 **Sabak:** Here’s a quick Hinglish lesson straight from the tech headlines. I’ve broken down what’s new and why a developer might want to care, all in three lines.  **1. Old Cars and the Analog Resistance [video]** **Kya naya hai:** Yeh video purani gaadiyan aur unki mechanical technology ko leke bane hue prerna ka combination lagta hai—bas ek nostalgic trip jo modern digitized duniya ko yaad dilata hai. **Developer ka kaam:** Agar aap hardware ya interaction design mein hain, to yeh reminder hai ki baaki rehne wale 'analog' experiences kitne powerful ho sakte hain agar unhe smart technology ke saath mil
+
+## 2026-12-24 — seekha (14 cheezein)
+
+- Floating data center near Norway will show how offshore wind could power AI
+- The Trouble with Teaching Computers Things
+- The Monopoly Software Driving the Collapse of Community Banks
+- The methane math of the data center boom
+- Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes
+- Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B
+- Doctor DisRespect Needs Help Launching His Multi-Player Game [video]
+- Show HN: SNSHero – Open-source no-install HTML5 RPG and 28-part AI devlog
+- GitHub Changelog
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+- Email notification fixes on github.com
+- Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
