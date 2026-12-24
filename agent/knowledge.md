@@ -2021,3 +2021,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot
 
 **Sabak:** Top headlines dekh kar lag raha hai ke tech world thoda aur "kaabil" (capable) ho raha hai, ya bas features bhaari ho rahi hain. Chaliye, headline ko samajhte hain aur uske "groot" (main point) aur developer ke perspective ko samajhte hain:  **1. Show HN: Open Voice Harness** *   **Kya naya?** Tumhare coding agents (jaise Cursor, Claude ya Kiro) se baat karna, lekin woh aapke phone se. Matlab, aap keyboard ya IDE se door bhi hon, lekin code "baat kar sakte hain." *   **Developer ka kaam:** Bahut acche liye. Agar aap remote location par ya travel kar rahe hon, toh coding ka "flow" break nahi ho
+
+## 2026-12-24 — seekha (14 cheezein)
+
+- National Counterterrorism Center Eyes Data Center Opponents
+- The Dead Internet Is Worse Than We Could Have Ever Imagined
+- The App Store and the end of software scarcity
+- Norad Tracks Santa
+- Google admits AI search is making 'far fewer people' visit websites
+- End of an Era
+- AI threatens security online, but secret Cold War broadcasts remain uncrackable
+- Silently set MFA for users in FusionAuth, force MFA for only breached passwords
+- GitHub Changelog
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+- Email notification fixes on github.com
+- Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot
+
+**Sabak:** **Headline Kitab:** "Digital Din aur Tech Kahaniyan"  **Hinglish Sabak (3 Line):**  1.  **Tech aur Policy ka Saamna:** Yeh headlines dikhate hain ki technology ab sirf tools nahi, balki **power** bana rahi hai. Kabhi data privacy ke liye ladai (Data Center Opponents), kabhi internet ki sadai (Dead Internet Theory), yeh dikhta hai ki tech companies aur government ki fighting boundaries ghari badh rahi hain.  2.  **AI ka Dual Nature:** Har headline AI ki dohri darya ki kahani sunati hai. Ek taraf AI search aur models websites ki traffic rok rahe hain, vahan doosri taraf yeh bhi hai ki "Cold War 
