@@ -7,7 +7,7 @@
   "gitlab": {"code": "200", "ok": true},
   "codeberg": {"code": "200", "ok": true},
   "bitbucket": {"code": "skip", "ok": true},
-  "gitlab_token": {"code": "403", "ok": true},
+  "gitlab_token": {"code": "000000", "ok": false},
   "netlify_token": {"code": "200", "ok": true},
   "cloudflare_token": {"code": "401", "ok": true, "note": "verify permission nahi"},
   "_end": true
