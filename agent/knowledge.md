@@ -2040,3 +2040,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot
 
 **Sabak:** **Headline Kitab:** "Digital Din aur Tech Kahaniyan"  **Hinglish Sabak (3 Line):**  1.  **Tech aur Policy ka Saamna:** Yeh headlines dikhate hain ki technology ab sirf tools nahi, balki **power** bana rahi hai. Kabhi data privacy ke liye ladai (Data Center Opponents), kabhi internet ki sadai (Dead Internet Theory), yeh dikhta hai ki tech companies aur government ki fighting boundaries ghari badh rahi hain.  2.  **AI ka Dual Nature:** Har headline AI ki dohri darya ki kahani sunati hai. Ek taraf AI search aur models websites ki traffic rok rahe hain, vahan doosri taraf yeh bhi hai ki "Cold War 
+
+## 2026-12-25 — seekha (14 cheezein)
+
+- Building a Pokemon Card Holder with Claude 3D
+- Show HN: A spec-verified desk and ergonomic chair fit calculator
+- Her Research Challenges the Pursuit of Happiness
+- World Model Trains a Humanoid Robot on 1 GPU (SuperMimic Explained)
+- ClassicTraffic – traffic camera timelapses from across the United States
+- Show HN: Play0, a minimal browser driver for testing web apps
+- Should I keep building my startup? I honestly need an advice
+- Show HN: The Population of Space
+- GitHub Changelog
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+- Email notification fixes on github.com
+
+**Sabak:** ### 📰 Headlines aur Hamari Kahani  Dekhiye, headlines poochein to baat sirf "naya" ya "kaam ka" tak limited nahi rehti. Ek headline sirf ek "kya naya hai" nahi batata, balki ek "kisi problem ka hua jawab" bhi hota hai. Agar hum inko "sochne ka kaam" samjhein, to har line ek alag hi "story" kehti hai.  ---  **1. Building a Pokemon Card Holder with Claude 3D** *   **Kya naya hai:** Yahan "Claude 3D" (AI tech) ka use physical objects banane ke liye hua hai. Pokemon Cards ka ek "holder" banana—ye ek creative project hai jo technology ko normal kanoon se alag karke "banane ka maza" deta hai. *   **
