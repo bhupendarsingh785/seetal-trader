@@ -3,7 +3,7 @@
   "youme": {"code": "200", "ok": true},
   "suno": {"code": "200", "ok": true},
   "vercel": {"code": "200", "ok": true},
-  "cloudflare": {"code": "200", "ok": true},
+  "cloudflare": {"code": "502", "ok": false},
   "gitlab": {"code": "200", "ok": true},
   "codeberg": {"code": "200", "ok": true},
   "bitbucket": {"code": "skip", "ok": true},
