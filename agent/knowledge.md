@@ -2078,3 +2078,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Email notification fixes on github.com
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-25 — seekha (14 cheezein)
+
+- Freenet 1.0. Freenet is a decentralized replacement for the World Wide Web
+- Chronos – Can you tell when a video was recorded from the hum in the room?
+- Stop Selling Software
+- What Makes a Quantum Programming Language?
+- Check Out the Largest Telescope Dome Perform Its First Ever Half-Turn
+- Is Your API Latin or Mandarin?
+- How Postgres Gets Developed
+- Advent of Evals Results
+- GitHub Changelog
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+- Email notification fixes on github.com
+
+**Sabak:** Here’s the breakdown of these headlines, translated into simple Hinglish, with a focus on what’s new and what it means for developers.  ### 1. Freenet 1.0 **Hinglish:** Freenet 1.0 laayi jaa rahi hai decentralized web ki nayi dunya. Ab website pe control sirf ek company ke haath mein nahi rahega. **Naya:** Pehle internet centralized tha (Google/Apple control karte the). Ab "Decentralized" ka matlab yeh hai ki data har computer (node) par distribute ho jayega. Ek server crash hone par bhi internet ka kaam rukna nahi chahiye. **Developer ka kaam:** Agar aap backend ya blockchain developer hain, 
