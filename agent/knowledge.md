@@ -2059,3 +2059,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Email notification fixes on github.com
 
 **Sabak:** ### 📰 Headlines aur Hamari Kahani  Dekhiye, headlines poochein to baat sirf "naya" ya "kaam ka" tak limited nahi rehti. Ek headline sirf ek "kya naya hai" nahi batata, balki ek "kisi problem ka hua jawab" bhi hota hai. Agar hum inko "sochne ka kaam" samjhein, to har line ek alag hi "story" kehti hai.  ---  **1. Building a Pokemon Card Holder with Claude 3D** *   **Kya naya hai:** Yahan "Claude 3D" (AI tech) ka use physical objects banane ke liye hua hai. Pokemon Cards ka ek "holder" banana—ye ek creative project hai jo technology ko normal kanoon se alag karke "banane ka maza" deta hai. *   **
+
+## 2026-12-25 — seekha (14 cheezein)
+
+- Bank of Baroda faces alleged 5TB data leak
+- The Case for Selling Chips to China, with ASML's Christophe Fouquet [video]
+- Reading the CHIPS Act Through the EPA
+- Show HN: DataFluxor – SEO, Etsy research and scraping tools with an MCP server
+- Windows 11 Could Get Native NVMe Support
+- LARL-1.0: A Copyright License Requiring Reciprocity for AI Training
+- Oxium – open-source, Rust-powered mobile automation engine
+- Statement of the WHO Technical Advisory Group on Virus Evol on MERS-Coronavirus
+- GitHub Changelog
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+- Email notification fixes on github.com
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
