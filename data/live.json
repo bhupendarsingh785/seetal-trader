@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T08:10:48+00:00",
- "generated_epoch": 1798186248,
+ "generated_at": "2026-12-25T15:44:39+00:00",
+ "generated_epoch": 1798213479,
  "source": "multi-provider: Yahoo q1/q2, Moneycontrol, Stooq (+ purana cache)",
  "providers": {
   "yahoo-q1": {
@@ -21,9 +21,9 @@
    "price": 1531.49
   },
   "eastmoney": {
-   "ok": true,
+   "ok": false,
    "symbol": "600519.SS",
-   "price": 1531.49
+   "note": "HTTP Error 502: Bad Gateway"
   },
   "moneycontrol": {
    "ok": false,
@@ -123,8 +123,8 @@
     25280.4004
    ],
    "bars": 76,
-   "last_bar_age_sec": 79841,
-   "market_time": 1798106400,
+   "last_bar_age_sec": 107074,
+   "market_time": 1798107068,
    "src": "yahoo-q1",
    "has_bars": true,
    "stale": false
@@ -194,8 +194,8 @@
     62977.1016
    ],
    "bars": 76,
-   "last_bar_age_sec": 79841,
-   "market_time": 1798106400,
+   "last_bar_age_sec": 107074,
+   "market_time": 1798107068,
    "src": "yahoo-q1",
    "has_bars": true,
    "stale": false
@@ -206,10 +206,10 @@
    "currency": "INR",
    "exchange": "BSE",
    "is_index": true,
-   "last": 82179.2,
+   "last": 82141.19,
    "prev_close": 82965.3,
-   "change": -786.1,
-   "change_pct": -0.95,
+   "change": -824.11,
+   "change_pct": -0.99,
    "or_high": 82990.57,
    "or_low": 82692.61,
    "or_mid": 82841.59,
@@ -219,9 +219,9 @@
    "stop": 82841.59,
    "target": null,
    "rr": null,
-   "distance_points": 811.37,
-   "distance_pct": 0.99,
-   "momentum_pct": 0.057,
+   "distance_points": 849.38,
+   "distance_pct": 1.03,
+   "momentum_pct": 0.011,
    "spark": [
     82297.5938,
     82299.9219,
@@ -262,11 +262,11 @@
     82137.9531,
     82142.1875,
     82141.1875,
-    82179.2031
+    82141.1875
    ],
    "bars": 76,
-   "last_bar_age_sec": 79842,
-   "market_time": 1798106400,
+   "last_bar_age_sec": 107075,
+   "market_time": 1798107145,
    "src": "yahoo-q1",
    "has_bars": true,
    "stale": false
@@ -336,8 +336,8 @@
     7430.9302
    ],
    "bars": 43,
-   "last_bar_age_sec": 51042,
-   "market_time": 1798146000,
+   "last_bar_age_sec": 78275,
+   "market_time": 1798137666,
    "src": "yahoo-q1",
    "has_bars": true,
    "stale": false
@@ -407,7 +407,7 @@
     25187.1504
    ],
    "bars": 43,
-   "last_bar_age_sec": 51042,
+   "last_bar_age_sec": 78275,
    "market_time": 1798139759,
    "src": "yahoo-q1",
    "has_bars": true,
@@ -478,7 +478,7 @@
     1228.8
    ],
    "bars": 76,
-   "last_bar_age_sec": 79843,
+   "last_bar_age_sec": 107075,
    "market_time": 1798106887,
    "src": "yahoo-q1",
    "has_bars": true,
@@ -549,7 +549,7 @@
     859.8
    ],
    "bars": 76,
-   "last_bar_age_sec": 79843,
+   "last_bar_age_sec": 107076,
    "market_time": 1798106887,
    "src": "yahoo-q1",
    "has_bars": true,
@@ -620,7 +620,7 @@
     2474.8999
    ],
    "bars": 76,
-   "last_bar_age_sec": 79844,
+   "last_bar_age_sec": 107076,
    "market_time": 1798106887,
    "src": "yahoo-q1",
    "has_bars": true,
@@ -691,7 +691,7 @@
     1092.0
    ],
    "bars": 76,
-   "last_bar_age_sec": 79844,
+   "last_bar_age_sec": 107076,
    "market_time": 1798106887,
    "src": "yahoo-q1",
    "has_bars": true,
@@ -762,7 +762,7 @@
     1083.5
    ],
    "bars": 76,
-   "last_bar_age_sec": 79844,
+   "last_bar_age_sec": 107076,
    "market_time": 1798106887,
    "src": "yahoo-q1",
    "has_bars": true,
@@ -833,7 +833,7 @@
     1630.0
    ],
    "bars": 76,
-   "last_bar_age_sec": 79845,
+   "last_bar_age_sec": 107077,
    "market_time": 1798106887,
    "src": "yahoo-q1",
    "has_bars": true,
@@ -904,7 +904,7 @@
     1075.0
    ],
    "bars": 76,
-   "last_bar_age_sec": 79845,
+   "last_bar_age_sec": 107077,
    "market_time": 1798106887,
    "src": "yahoo-q1",
    "has_bars": true,
@@ -975,7 +975,7 @@
     2286.8
    ],
    "bars": 76,
-   "last_bar_age_sec": 79846,
+   "last_bar_age_sec": 107077,
    "market_time": 1798106888,
    "src": "yahoo-q1",
    "has_bars": true,
@@ -1046,7 +1046,7 @@
     296.5
    ],
    "bars": 76,
-   "last_bar_age_sec": 79846,
+   "last_bar_age_sec": 107077,
    "market_time": 1798106887,
    "src": "yahoo-q1",
    "has_bars": true,
@@ -1117,7 +1117,7 @@
     345.6
    ],
    "bars": 43,
-   "last_bar_age_sec": 51046,
+   "last_bar_age_sec": 78278,
    "market_time": 1798135201,
    "src": "yahoo-q1",
    "has_bars": true,
@@ -1188,7 +1188,7 @@
     393.33
    ],
    "bars": 43,
-   "last_bar_age_sec": 51047,
+   "last_bar_age_sec": 78278,
    "market_time": 1798135200,
    "src": "yahoo-q1",
    "has_bars": true,
@@ -1259,7 +1259,7 @@
     142.0
    ],
    "bars": 43,
-   "last_bar_age_sec": 51047,
+   "last_bar_age_sec": 78278,
    "market_time": 1798135200,
    "src": "yahoo-q1",
    "has_bars": true,
@@ -1330,7 +1330,7 @@
     739.8
    ],
    "bars": 41,
-   "last_bar_age_sec": 51047,
+   "last_bar_age_sec": 78279,
    "market_time": 1798135200,
    "src": "yahoo-q1",
    "has_bars": true,
