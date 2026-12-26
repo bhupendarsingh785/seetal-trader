@@ -2148,3 +2148,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Email notification fixes on github.com
 
 **Sabak:** Here's a quick 3-line crash course on what's hot and what matters for developers:  **The new stuff:** - **"Orbit verticality and size as predictors of vertical pupils in nocturnal mammals"** — Fresh biology/physics research showing how eye shape relates to an animal's movement and environment. Good for anyone curious about evolutionary design. - **"Dario Amodei is taking advice from his pet horse"** — A quirky look at AI leadership and decision-making, humanizing the tech world. - **"Trace Act – Tracking users of AI models developed by foreign adversaries"** — Policy/regulation alert. This cou
+
+## 2026-12-26 — seekha (14 cheezein)
+
+- South Korea orders more drone-killing lasers
+- What is up with people on the internet
+- Carrel: Single-Purpose Writing OS
+- Localink–Run your business. Not chaos
+- Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes
+- Show HN: Nostos – Self-hosted reading library where quotes keep their source
+- I regret my website redesign (2022)
+- Nanohider – The Invisible Crypto Miner – L3ak
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Bolne do, headline padh ke lagega ki ye tech news aur mazaak ka mix hai, par inmein ek "developer vibe" clearly show karta hai. Chaliye line-by-line decode karte hain:  1.  **South Korea orders more drone-killing lasers**     *   **Naya kya hai?** Ye defense tech ka naya front hai. Drones par laser se kitaab (kill) karna, jo advance hona chahiye tha kyunki drone technology me safalta chalti ja rahi hai.     *   **Developer ke liye kaam?** Hardwar aur embedded systems ke liye. Agar aap hardware karte hain, toh ye laser systems ek naya challenge hain—real-time processing, power management aur ta
