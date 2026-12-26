@@ -2129,3 +2129,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Email notification fixes on github.com
 
 **Sabak:** **Headlines decode karo, Shayar ban ke:**  1.  **Tech ke naye experiment:**     *   **"Deterministic SHA-256 proxy"** aur **"Glibc cbrt is not monotonic"**—ye developer ke liye head-scratching puzzles hain. Pehle ek tax save karna, phir C library mein math bug khoondna. Ye dikhta hai ki AI aur backend tools mein "determinism" ka kaam karna mushkil hai, jaise ki token tax kaise katra hai.  2.  **Science aur "Vibe":**     *   **"A New A.I. Find in a 1968 Photo from Space"**—ye history ka ek twist hai. AI purani images mein naye raaste khod raha hai, jaise ki nuclear test ka flash dhundhna. **"I 
+
+## 2026-12-26 — seekha (14 cheezein)
+
+- The Engine of Progress [pdf]
+- Why doesn't the compiler do that?
+- Meetful vs. Zoom/Meet/Teams: 16x–54x faster on 4G/bad Wi-Fi, 0 dropped calls
+- A simple MCP server in R: asking an AI assistant about NHANES data
+- Dario Amodei is taking advice from his pet horse
+- Neural nets, fluids and splats on a 1988 console [video]
+- Trace Act – Tracking users of AI models developed by foreign adversaries
+- Orbit verticality and size as predictors of vertical pupils in nocturnal mammals
+- GitHub Changelog
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+- Email notification fixes on github.com
+
+**Sabak:** Here's a quick 3-line crash course on what's hot and what matters for developers:  **The new stuff:** - **"Orbit verticality and size as predictors of vertical pupils in nocturnal mammals"** — Fresh biology/physics research showing how eye shape relates to an animal's movement and environment. Good for anyone curious about evolutionary design. - **"Dario Amodei is taking advice from his pet horse"** — A quirky look at AI leadership and decision-making, humanizing the tech world. - **"Trace Act – Tracking users of AI models developed by foreign adversaries"** — Policy/regulation alert. This cou
