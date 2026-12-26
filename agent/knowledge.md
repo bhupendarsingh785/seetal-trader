@@ -2110,3 +2110,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Issue timeline preview on by default and draft issue status
 
 **Sabak:** # Saas aur Dev Tools: Naya Kya Hai?  **GitHub Changelog** — har release ka summary, issues, aur PRs ka saath. Developers ke liye: koi bhi naya feature ya bug samjhne ke liye pehla point of reference. Kisi bhi integration ya update ko track karna mushkil nahi.  **Automations cron trigger and more in Copilot for JetBrains** — IDE mein tasks automate karna, waqt save karna. Developer ke liye: repetitive commands ya workflows ko schedule karna, coding ke beech disturbance bina focus rahna.  **Secret scanning adds CrowdStrike and GoDaddy detectors** — code mein chupke credentials khojne ka naya tar
+
+## 2026-12-26 — seekha (14 cheezein)
+
+- Show HN: Deterministic SHA-256 proxy to cut Claude's Cyrillic token tax
+- A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test
+- I have a dream, for the energy in our homes
+- If you must vibe code, here are some projects we'd like to see
+- Glibc cbrt is not monotonic
+- The Loss of Herd Immunity, and Trust, Fuels Measles Outbreaks
+- Some OSS project is accctive in hotiday season
+- Homomorphic Encrypted Inference of Large Language Model with KV Cache
+- GitHub Changelog
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+- Email notification fixes on github.com
+
+**Sabak:** **Headlines decode karo, Shayar ban ke:**  1.  **Tech ke naye experiment:**     *   **"Deterministic SHA-256 proxy"** aur **"Glibc cbrt is not monotonic"**—ye developer ke liye head-scratching puzzles hain. Pehle ek tax save karna, phir C library mein math bug khoondna. Ye dikhta hai ki AI aur backend tools mein "determinism" ka kaam karna mushkil hai, jaise ki token tax kaise katra hai.  2.  **Science aur "Vibe":**     *   **"A New A.I. Find in a 1968 Photo from Space"**—ye history ka ek twist hai. AI purani images mein naye raaste khod raha hai, jaise ki nuclear test ka flash dhundhna. **"I 
