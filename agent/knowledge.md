@@ -2167,3 +2167,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Bolne do, headline padh ke lagega ki ye tech news aur mazaak ka mix hai, par inmein ek "developer vibe" clearly show karta hai. Chaliye line-by-line decode karte hain:  1.  **South Korea orders more drone-killing lasers**     *   **Naya kya hai?** Ye defense tech ka naya front hai. Drones par laser se kitaab (kill) karna, jo advance hona chahiye tha kyunki drone technology me safalta chalti ja rahi hai.     *   **Developer ke liye kaam?** Hardwar aur embedded systems ke liye. Agar aap hardware karte hain, toh ye laser systems ek naya challenge hain—real-time processing, power management aur ta
+
+## 2026-12-27 — seekha (14 cheezein)
+
+- FDARxBench: Testing LLMs on 17,000 questions about FDA drug labels
+- Ask HN: Have you recently felt that excitement of solving a hard problem?
+- Skeuomorphic Deck Design
+- Hater's Guide to the AI Bubble
+- Show HN: I rebuild Halo as a RL gym
+- Acousto-optic modulator [think of it as a "tuner" for laser beams]
+- It was the best of times, it was the worst of times
+- Deep Learning Videos Are Shallow or Confusing, So I Made One from Scratch
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Headlines parh kar laga ki tech aur creative world ek-do doosre mein kitna mashup ho raha hai. Yahan 3 line ka sabak (lesson) hai, jo reading ke saath evolve bhi ho raha hai:  **1. "What's New?" (Naya Kyun?)** Yeh line samjhati hai ki tech industry ab sirf "naya tool banana" nahi, balki uska **"specific impact"** Dekh raha hai. *   **FDARxBench** naye regulation aur AI ke meeting point ko dikhata hai—Labels par testing. *   **Deep Learning Videos** education system ko sambhalne ki koshish hai kyunki current videos "shallow ya confusing" hain. *   **Show HN: I rebuild Halo** basically ek "fan p
