@@ -2186,3 +2186,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Headlines parh kar laga ki tech aur creative world ek-do doosre mein kitna mashup ho raha hai. Yahan 3 line ka sabak (lesson) hai, jo reading ke saath evolve bhi ho raha hai:  **1. "What's New?" (Naya Kyun?)** Yeh line samjhati hai ki tech industry ab sirf "naya tool banana" nahi, balki uska **"specific impact"** Dekh raha hai. *   **FDARxBench** naye regulation aur AI ke meeting point ko dikhata hai—Labels par testing. *   **Deep Learning Videos** education system ko sambhalne ki koshish hai kyunki current videos "shallow ya confusing" hain. *   **Show HN: I rebuild Halo** basically ek "fan p
+
+## 2026-12-27 — seekha (14 cheezein)
+
+- AI coding will increase your incident rate
+- Saraswat bank from India, is breached and down
+- Publishing Git repos with a static site generator
+- Textism, Retooled and Rejoiced
+- Shrinking Ruby Memory Part 2: ISeqs
+- Show HN: Macbeth as Puppet Theater
+- OpenAI announces proof of full BSD conjecture
+- PQC Alert – 8KB zero-telemetry Chrome extension for post-quantum TLS checks
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Headline decoding done. Here’s the lay of the land in Hinglish, split into what’s fresh vs. what’s dev-tools deep:  **Naya (What’s new/buzzing):** - **AI coding will increase your incident rate:** AI log kar raha hai, lekin result quality control fail ho raha hai—devs ko pata chal raha hai, lekin incidents (bugs/productions issues) badh rahe hain. - **OpenAI announces proof of full BSD conjecture:** Sabse bada maths neta. Full BSD conjecture prove ho gaya—pure maths ke liye ek bada milestone, lekin practical developers ke liye kuch khas nahi, bas “interesting” category mein. - **PQC Alert – 8K
