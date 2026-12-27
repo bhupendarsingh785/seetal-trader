@@ -2,7 +2,7 @@
   "paused": false,
   "learn_count": 119,
   "last_learn": "2026-12-27T19:20:00Z",
-  "score": 101,
+  "score": 102,
   "history": [
     {
       "at": "2026-12-09T03:06:20Z",
@@ -256,14 +256,6 @@
     }
   ],
   "brain": [
-    {
-      "at": "2026-12-10T20:28:22Z",
-      "chuna": [],
-      "wajah": [
-        "sab kaam ho chuke — khud naye kaam dhoondhe"
-      ],
-      "hua": []
-    },
     {
       "at": "2026-12-11T10:31:33Z",
       "chuna": [],
@@ -744,6 +736,14 @@
     },
     {
       "at": "2026-12-27T20:00:26Z",
+      "chuna": [],
+      "wajah": [
+        "sab kaam ho chuke — khud naye kaam dhoondhe"
+      ],
+      "hua": []
+    },
+    {
+      "at": "2026-12-27T23:46:46Z",
       "chuna": [],
       "wajah": [
         "sab kaam ho chuke — khud naye kaam dhoondhe"
