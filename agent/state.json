@@ -2,7 +2,7 @@
   "paused": false,
   "learn_count": 117,
   "last_learn": "2026-12-27T03:38:21Z",
-  "score": 100,
+  "score": 101,
   "history": [
     {
       "at": "2026-12-08T05:58:59Z",
@@ -256,16 +256,6 @@
     }
   ],
   "brain": [
-    {
-      "at": "2026-12-09T01:50:30Z",
-      "chuna": [
-        "likho: Swag ke liye 3 line ki seedhi baat (kya sudharna chahiye)"
-      ],
-      "wajah": [
-        "aaj ke din ki pehli baat likhni hai"
-      ],
-      "hua": []
-    },
     {
       "at": "2026-12-09T13:58:15Z",
       "chuna": [],
@@ -751,6 +741,14 @@
       ],
       "wajah": [
         "aaj ke din ki pehli baat likhni hai"
+      ],
+      "hua": []
+    },
+    {
+      "at": "2026-12-27T08:44:35Z",
+      "chuna": [],
+      "wajah": [
+        "sab kaam ho chuke — khud naye kaam dhoondhe"
       ],
       "hua": []
     }
