@@ -2205,3 +2205,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Headline decoding done. Here’s the lay of the land in Hinglish, split into what’s fresh vs. what’s dev-tools deep:  **Naya (What’s new/buzzing):** - **AI coding will increase your incident rate:** AI log kar raha hai, lekin result quality control fail ho raha hai—devs ko pata chal raha hai, lekin incidents (bugs/productions issues) badh rahe hain. - **OpenAI announces proof of full BSD conjecture:** Sabse bada maths neta. Full BSD conjecture prove ho gaya—pure maths ke liye ek bada milestone, lekin practical developers ke liye kuch khas nahi, bas “interesting” category mein. - **PQC Alert – 8K
+
+## 2026-12-27 — seekha (14 cheezein)
+
+- Show HN: The Cabin, a 3D puzzle game
+- In an experiment, an AI model produced 52 citations. Only two were real
+- Show HN: CloneTree – Local browser extension to deep-clone Jira Epics
+- New KVM guest-to-host escape
+- The Age of Selfware
+- Dear Boys, Looksmaxxing Is a Fool's Errand
+- Sync-in: self-hosted platform for file storage, synchronization, collaboration
+- Show HN: PolyEdge – Audit Polymarket UMA resolution traps, MIT zero-custody SDK
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** **Headline to Hinglish Translation & Lesson**  Here is a breakdown of the current trends and what a developer should take away from them:  **1. The Mix of High-Tech and High-Concept** *   **The Cabin / PolyEdge / CloneTree:** These are "Show HN" posts—showcasing specific technical projects, games, or browser tools. They signal a vibrant community building niche utilities. *   **The Age of Selfware / New KVM guest-to-host escape:** These represent the "bleeding edge" of security and system architecture. "Selfware" implies autonomous AI agents, while the KVM escape is a critical security vulnera
