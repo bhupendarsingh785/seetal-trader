@@ -2224,3 +2224,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** **Headline to Hinglish Translation & Lesson**  Here is a breakdown of the current trends and what a developer should take away from them:  **1. The Mix of High-Tech and High-Concept** *   **The Cabin / PolyEdge / CloneTree:** These are "Show HN" posts—showcasing specific technical projects, games, or browser tools. They signal a vibrant community building niche utilities. *   **The Age of Selfware / New KVM guest-to-host escape:** These represent the "bleeding edge" of security and system architecture. "Selfware" implies autonomous AI agents, while the KVM escape is a critical security vulnera
+
+## 2026-12-28 — seekha (14 cheezein)
+
+- Who Will You Be at the End of the World?
+- What It Takes to Reclaim Your Attention Span
+- Can America beat China in open AI models?
+- Anthropic engineer argues Claude should have conditional lethal authority
+- Long prompts made short requests wait 25 seconds. Taking turns cut that to 2
+- Trump's speeches have tripled in length, and 96% of them say "beautiful"
+- Show HN: CheckMyMonitor – Local OLED burn-in and Hz test with blind recheck
+- Red Alert 2 in Full 3D – Teaser Trailer [video]
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** **Sirf headline padho, samjho aur Hinglish mein 3-line summary do:**  1. **Who Will You Be at the End of the World?**    *Kya:* World-end scenario mein apni identity dhundhna.    *Kaam:* Apni values aur future ke baarein sochen.  2. **What It Takes to Reclaim Your Attention Span**    *Kya:* Attention girane aur focus wapas laane ka struggle.    *Kaam:* Digital detox aur mental clarity ke liye naye habits banana.  3. **Can America beat China in open AI models?**    *Kya:* Open-source AI race mein US aur China ke beech competition.    *Kaam:* Technological innovation aur global AI dominance ki r
