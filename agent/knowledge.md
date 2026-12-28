@@ -2262,3 +2262,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Here are 3 lines on what's new and what's useful for developers:  **The Naya Stuff:** - **"Game of Trees" moving into OpenBSD**: A meaningful shift in how operating systems handle data structures, signaling a new era of performance optimization at the kernel level. - **"Muse AI" hitting those CAPTCHAs**: The arms race between AI generation and verification is intensifying—now even image models are getting "verified," blurring the line between human and machine output. - **DiodeBug**: A novel open-source tool that uses AI to review PCB schematics, automating a traditionally manual engineering t
+
+## 2026-12-28 — seekha (14 cheezein)
+
+- The year I stopped writing code
+- Silver Computing and Cognitive Accessibility
+- Hollywood Might Be Doomed
+- Show HN: Replantio – Draw an area anywhere on Earth, see what would thrive there
+- Bare-metal GPS: From Python to FPGA [video]
+- Sysco Completes $29B Restaurant Depot Acquisition
+- DNS ad blocking and ECS spoofing
+- Iximiuz Labs year wrap-up: how the platform is doing, and what's next
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Sure, yahan ek quick Hinglish lesson hai headlines padhne aur unka matlb samajhne ki:  **Tips:** Headlines main usually "action" ya "story" ka hint milta hai. "Show HN" ya "Iximiuz" jaise names developers ya tech community ke hain, to ye tech-interest rakhte hain.  **3-line ka sabak (3-line summary technique):**  1. **Main subject (Kya hai?):** Headline main pehli line ya wo keyword jo centre main ho. 2. **Action/Result (Kya hua?):** Verb ya result jo describe karta hai ki kya ho raha hai. 3. **Context/Why (Kyun/For whom?):** Background ya audience.  **Ab examples dekhte hain Har ek ke liye 3-
