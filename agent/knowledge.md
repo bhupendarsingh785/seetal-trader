@@ -2243,3 +2243,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** **Sirf headline padho, samjho aur Hinglish mein 3-line summary do:**  1. **Who Will You Be at the End of the World?**    *Kya:* World-end scenario mein apni identity dhundhna.    *Kaam:* Apni values aur future ke baarein sochen.  2. **What It Takes to Reclaim Your Attention Span**    *Kya:* Attention girane aur focus wapas laane ka struggle.    *Kaam:* Digital detox aur mental clarity ke liye naye habits banana.  3. **Can America beat China in open AI models?**    *Kya:* Open-source AI race mein US aur China ke beech competition.    *Kaam:* Technological innovation aur global AI dominance ki r
+
+## 2026-12-28 — seekha (14 cheezein)
+
+- Show HN: DiodeBug – Open-source AI reviewer for PCB schematics
+- Show HN: Ember,co-op survival game where you are a flame and tender the campfire
+- Muse AI passes "Verify you're human"
+- Did anyone test Jev vs. Google Decisions v2 yet?
+- Video Streaming Delay: What Causes It and How to Fix It
+- Exploring CPU Caches
+- Game of Trees moves into OpenBSD base, port removed
+- Anthropic's offer to fund biology research turns humans into tools of AI
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Here are 3 lines on what's new and what's useful for developers:  **The Naya Stuff:** - **"Game of Trees" moving into OpenBSD**: A meaningful shift in how operating systems handle data structures, signaling a new era of performance optimization at the kernel level. - **"Muse AI" hitting those CAPTCHAs**: The arms race between AI generation and verification is intensifying—now even image models are getting "verified," blurring the line between human and machine output. - **DiodeBug**: A novel open-source tool that uses AI to review PCB schematics, automating a traditionally manual engineering t
