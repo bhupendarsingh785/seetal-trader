@@ -2319,3 +2319,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Here's a quick Hinglish breakdown of these tech headlines:  **1. Kepler** – Self-hosted AI assistant jo aapke coding sessions bhi handle karta hai. Developer ke liye: **"Set it once, run anywhere"** – developer environment ko local rakh kar cloud dependency se mukti.  **2. Show HN: Word folding puzzle** – Daily fox cartoon wali puzzle game. Developer ke liye: **"Gamified user engagement"** – simple frontend logic with daily content updates keeps users coming back.  **3. 'I'm a Pirate' Unredacted Filing** – Meta ke torrenting details ka open dossier. Developer ke liye: **"Copyright vs. AI train
+
+## 2026-12-29 — seekha (14 cheezein)
+
+- Can you take pass k to the cost-intelligence frontier?
+- Claim: Generalized star height at most one
+- Predator Scandal Closes in on Greece's Mitsotakis
+- Write-budget benchmark for neuromorphic learning (Dafny/Z3/TLA+)
+- Building a Statically Typed Shell
+- Show HN: Lemon-pi, the fastest inference plugin for pi agent to run local models
+- Show HN: Mac-use: 0.46ms macOS computer use in C/Swift (0 focus steals, 738 tok)
+- Ask HN: Has your employer taken the security apocalpyse seriously?
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Here's the breakdown in Hinglish:  **Naya kya hai?** — AI, verification, and hardware-performance tracking is getting serious. We're seeing a shift from "cool demos" to "mission-critical infrastructure." The headlines show developers aren't just building features anymore—they're auditing them (Dafny/Z3), securing them (security apocalypse), and optimizing down to the millisecond (0.46ms macOS use). It's the "cost-intelligence frontier" where every token and cycle counts.  **Developer ke liye kya kaam ka hai?** — 1. **Verification matters:** Tools like Dafny, Z3, and TLA+ are now part of the st
