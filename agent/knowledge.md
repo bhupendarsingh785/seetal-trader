@@ -2281,3 +2281,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Sure, yahan ek quick Hinglish lesson hai headlines padhne aur unka matlb samajhne ki:  **Tips:** Headlines main usually "action" ya "story" ka hint milta hai. "Show HN" ya "Iximiuz" jaise names developers ya tech community ke hain, to ye tech-interest rakhte hain.  **3-line ka sabak (3-line summary technique):**  1. **Main subject (Kya hai?):** Headline main pehli line ya wo keyword jo centre main ho. 2. **Action/Result (Kya hua?):** Verb ya result jo describe karta hai ki kya ho raha hai. 3. **Context/Why (Kyun/For whom?):** Background ya audience.  **Ab examples dekhte hain Har ek ke liye 3-
+
+## 2026-12-29 — seekha (14 cheezein)
+
+- EWM – Emacs Wayland Manager
+- Show HN: Melbourne in 3D, with its real trams, trains and buses moving live
+- Software was plenty stochastic before LLMs came around
+- AI Agents Complicate the Lives of Human Customer Support Staff
+- Can America beat China in open AI models?
+- Why Did the US Strike Cuba Now? The stated rationale doesn't make sense
+- Hedge Funds Privately Meet Trump Officials While Betting on Deals
+- Anthropic under fire for hoovering up metadata on Claude users
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Here is the 3-line lesson (in Hinglish):  **1. Technical Innovations** EMW (Emacs Wayland Manager) aur Melbourne 3D—ye development ke naye projects hain. IDK y developer inko try karein, par ye "real-time" aur "wayland" wali tech future ka hissa hain.  **2. AI aur Business** Software already "stochastic" (random/chaotic) tha, LLM ne bas isko aur complex kar diya. AI Agents customer support mein confusion bada rahe hain, jabki companies US-China AI race mein involved hain.  **3. Ethics aur Privacy** Anthropic jaise companies user metadata collect kar rahe hain, jo privacy ke liye badhaaiyan hai
