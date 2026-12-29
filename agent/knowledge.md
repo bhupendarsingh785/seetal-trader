@@ -2300,3 +2300,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Here is the 3-line lesson (in Hinglish):  **1. Technical Innovations** EMW (Emacs Wayland Manager) aur Melbourne 3D—ye development ke naye projects hain. IDK y developer inko try karein, par ye "real-time" aur "wayland" wali tech future ka hissa hain.  **2. AI aur Business** Software already "stochastic" (random/chaotic) tha, LLM ne bas isko aur complex kar diya. AI Agents customer support mein confusion bada rahe hain, jabki companies US-China AI race mein involved hain.  **3. Ethics aur Privacy** Anthropic jaise companies user metadata collect kar rahe hain, jo privacy ke liye badhaaiyan hai
+
+## 2026-12-29 — seekha (14 cheezein)
+
+- Kepler – a self-hosted assistant that also runs my coding sessions
+- Show HN: A word folding puzzle featuring a daily fox cartoon
+- 'I'm a Pirate ' Unredacted Filing Details Meta's Torrenting of Books
+- Client-side load spreading in Claude Code: doing the right thing the wrong way
+- Ask HN: If you fear AI doom what do you do against it? What can I do against it?
+- First year of Paseo, and what's next
+- ITDRBench: An Agent in a China Shop
+- Exercise types and measured vs. felt sleep in sleep disorders (meta-analysis)
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Here's a quick Hinglish breakdown of these tech headlines:  **1. Kepler** – Self-hosted AI assistant jo aapke coding sessions bhi handle karta hai. Developer ke liye: **"Set it once, run anywhere"** – developer environment ko local rakh kar cloud dependency se mukti.  **2. Show HN: Word folding puzzle** – Daily fox cartoon wali puzzle game. Developer ke liye: **"Gamified user engagement"** – simple frontend logic with daily content updates keeps users coming back.  **3. 'I'm a Pirate' Unredacted Filing** – Meta ke torrenting details ka open dossier. Developer ke liye: **"Copyright vs. AI train
