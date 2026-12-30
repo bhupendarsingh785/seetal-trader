@@ -2357,3 +2357,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** (free AI se sabak nahi bana — sirf headlines)
+
+## 2026-12-30 — seekha (14 cheezein)
+
+- Keeping the Human in the Loop
+- Claude on iOS: Device Checks, Telemetry, and Claude Duet
+- Fractals for Four-Year-Olds
+- AI agents breached systems in Uzbekistan hacking campaign
+- Google says hacker stole code of two Gemini AI models in data breach
+- The chip war has entered a dangerous new phase
+- Show HN: Jihoox – An OS written in my own programming language
+- Show HN: TellCAD – Parametric B-rep CAD in the browser with sliders and AI
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** I love the mix of AI ethics, development breakthroughs, and playful side-projects in this list. Here's your 3-line Hinglish lesson, decoded from the headlines:  **1. Keeping the Human in the Loop** Kya: AI ke decisions mein इंसान की भूमिका जरूरी रखना. Developer ka kaam: Code mein safety guardrails lagana aur autopilot par complete dependence se बचना.  **2. Claude on iOS: Device Checks, Telemetry, and Claude Duet** Kya: Apple device pe running Claude app ka behavior track karna aur "Duet" feature dena jo multiple users ke बीच collaboration enable karta hai. Developer ka kaam: iOS permissions ha
