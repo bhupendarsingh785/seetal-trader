@@ -2338,3 +2338,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Here's the breakdown in Hinglish:  **Naya kya hai?** — AI, verification, and hardware-performance tracking is getting serious. We're seeing a shift from "cool demos" to "mission-critical infrastructure." The headlines show developers aren't just building features anymore—they're auditing them (Dafny/Z3), securing them (security apocalypse), and optimizing down to the millisecond (0.46ms macOS use). It's the "cost-intelligence frontier" where every token and cycle counts.  **Developer ke liye kya kaam ka hai?** — 1. **Verification matters:** Tools like Dafny, Z3, and TLA+ are now part of the st
+
+## 2026-12-30 — seekha (14 cheezein)
+
+- Why is my Windows ping command not reporting a loss of pings?
+- Changan's subsidiary Dongan Auto ignited rotary engine for EVs
+- PowerShell 7 ISE 2.3.5/2.4.5
+- How Feature Store lets quants build on each other's work
+- Epistemic Collapse; Next Steps
+- France's National Assembly website defaced
+- Coordinating Claude Code, Codex and Gemini with Independent Review
+- Show HN: Trackmeld – Convert YouTube Playlists to Spotify
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** (free AI se sabak nahi bana — sirf headlines)
