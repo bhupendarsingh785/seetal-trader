@@ -2376,3 +2376,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** I love the mix of AI ethics, development breakthroughs, and playful side-projects in this list. Here's your 3-line Hinglish lesson, decoded from the headlines:  **1. Keeping the Human in the Loop** Kya: AI ke decisions mein इंसान की भूमिका जरूरी रखना. Developer ka kaam: Code mein safety guardrails lagana aur autopilot par complete dependence se बचना.  **2. Claude on iOS: Device Checks, Telemetry, and Claude Duet** Kya: Apple device pe running Claude app ka behavior track karna aur "Duet" feature dena jo multiple users ke बीच collaboration enable karta hai. Developer ka kaam: iOS permissions ha
+
+## 2026-12-30 — seekha (14 cheezein)
+
+- Chrono Trigger: bit-exact decompilation
+- James Russell, Whose Invention Made the CD and DVD Possible, Dies at 95
+- A hook that stops Claude Code finishing while tests fail
+- France facing wave of cyberattacks of "unprecedented" intensity
+- TinyGo on a Macintosh Plus
+- Five Ways I've Pushed AI in Economic Policy This Year
+- "Taste" Is Us
+- I Gave My Bank Account to OpenAI Skydive: Here Are My Finances
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Is lineup ko padhke laga ki technology aur life ka collision ho raha hai—ek taraf basi hui dunya (CDs, economic policy) aur doosri taraf naye teen (AI coding, cybersecurity, vintage computers).  Iliye, Hinglish mein 3 line ka lesson de raha hoon:  **1. "Chrono Trigger" se lekar "TinyGo" tak—development ab bas "bana na hai", balki "wapas laana" hai.** Ab developers ko sirf naya code likhne ka maqsad nahi, balki purane legacy systems ko naye platforms par laane ka kaam karna padta hai. Example: *TinyGo* jaise tools se old hardware ko zinda rakhna ab ek naye challenge ki tarah hai.  **2. "James R
