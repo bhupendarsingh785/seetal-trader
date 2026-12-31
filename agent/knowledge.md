@@ -2433,3 +2433,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Headlines ko padha, ab Hinglish mein 3-line summary:  **1. AdaShape 0.4** Naya: Simple 3D modeling tool. Developer ke liye: Lightweight architecture, quick iteration cycles—basically a "sketchbook" for CAD instead of enterprise-heavy software.  **2. Codeyst 2.0** Naya: Web aur mobile app banane ka platform. Developer ke liye: Full-stack boilerplate gone—auth, database, deployment saare steps automate ho gaye hain, ab sirf feature building bachta hai.  **3. Time-restricted game** Naya: Time sirf flashlight beam ke andar move karta hai. Developer ke liye: Unique rendering loop—logic basically ti
+
+## 2026-12-31 — seekha (14 cheezein)
+
+- Rich Sutton's Lecture on "Deconstructing Reinforcement Learning" at ICML 2009
+- Prepping for the AI Hackening
+- Why long until there are advertisements between AI prompts?
+- T3OS: Ubuntu Optimized for Agents [video]
+- Fred Wilson – What Happened in 2026
+- River-1-Base: a 2.66T-parameter open-weight model
+- Ask your agent: what kind of boss are you?
+- Cars Ars Technica drove in 2026
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Headlines ko padhein, Hinglish me samajhein, aur 3 lines me seekhein.  **Rich Sutton's Lecture on "Deconstructing Reinforcement Learning" at ICML 2009** Yeh us lecture ka classik moment hai jismein reinforcement learning (RL) ka future likha hua hai. Sutton ne "Bitter Lesson" bataya—computing power aur experience se seekhna human intuition se zyada farak padata hai. Developer ke liye yeh yeh sikhata hai ki models ko zyada data aur compute dene se better results milete hain, complex algorithms ko ignore karna seekhna chahiye.  **Prepping for the AI Hackening** Yeh "hackening" (hacking + maratho
