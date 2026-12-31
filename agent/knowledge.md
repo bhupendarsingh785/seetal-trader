@@ -2414,3 +2414,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Okay, headline-to-Hinglish gaadi chalana seekhte hain. Yahan main 3 lines mein inhe simple words mein samjhata hoon, aur developer ke liye kya point hai yeh bhi batata hoon.  1.  **Manage multiple self-hosted Supabase projects from one dashboard**     *   **Hinglish:** ek dashboard se baar-baar khud bane Supabase projects sambhalo.     *   **Developer ka kaam:** Agar aap multiple clients ke liye ya apne aap ke liye projects host karte hain, toh baar-baar login karna ya configuration karna mushkil ho sakti hai. Yeh feature ek "central control room" jaisa hai jo sabko ek jagah manage karta hai, 
+
+## 2026-12-31 — seekha (14 cheezein)
+
+- Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated
+- Show HN: Codeyst 2.0 – People can build web and mobile applications
+- A game where time only moves inside the flashlight beam (OpenAI internal)
+- Chatham House Rule used around the world to encourage inclusive open dialogue
+- Surimpression: A music video made in MS-DOS
+- An engine that derives its own scientific questions
+- Trump signs legislation to ban Chinese cars from US market
+- Show HN: MSX 2 Emulator in the Browser
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Headlines ko padha, ab Hinglish mein 3-line summary:  **1. AdaShape 0.4** Naya: Simple 3D modeling tool. Developer ke liye: Lightweight architecture, quick iteration cycles—basically a "sketchbook" for CAD instead of enterprise-heavy software.  **2. Codeyst 2.0** Naya: Web aur mobile app banane ka platform. Developer ke liye: Full-stack boilerplate gone—auth, database, deployment saare steps automate ho gaye hain, ab sirf feature building bachta hai.  **3. Time-restricted game** Naya: Time sirf flashlight beam ke andar move karta hai. Developer ke liye: Unique rendering loop—logic basically ti
