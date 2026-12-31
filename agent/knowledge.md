@@ -2395,3 +2395,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Is lineup ko padhke laga ki technology aur life ka collision ho raha hai—ek taraf basi hui dunya (CDs, economic policy) aur doosri taraf naye teen (AI coding, cybersecurity, vintage computers).  Iliye, Hinglish mein 3 line ka lesson de raha hoon:  **1. "Chrono Trigger" se lekar "TinyGo" tak—development ab bas "bana na hai", balki "wapas laana" hai.** Ab developers ko sirf naya code likhne ka maqsad nahi, balki purane legacy systems ko naye platforms par laane ka kaam karna padta hai. Example: *TinyGo* jaise tools se old hardware ko zinda rakhna ab ek naye challenge ki tarah hai.  **2. "James R
+
+## 2026-12-31 — seekha (14 cheezein)
+
+- Manage multiple self-hosted Supabase projects from one dashboard
+- Anthropic replaced the spyware Umber Finch with another: Glistening Summit
+- Emulating the Fairchild F8 Processor with an AVR
+- Wordle Off – Head-to-Head Version of Wordle
+- Update on our December 25 2026 incident
+- Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts
+- Wasmdevkit: A portable WebAssembly development kit for Windows
+- I just stole $960 from the lemmy.1095.me spambots
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Okay, headline-to-Hinglish gaadi chalana seekhte hain. Yahan main 3 lines mein inhe simple words mein samjhata hoon, aur developer ke liye kya point hai yeh bhi batata hoon.  1.  **Manage multiple self-hosted Supabase projects from one dashboard**     *   **Hinglish:** ek dashboard se baar-baar khud bane Supabase projects sambhalo.     *   **Developer ka kaam:** Agar aap multiple clients ke liye ya apne aap ke liye projects host karte hain, toh baar-baar login karna ya configuration karna mushkil ho sakti hai. Yeh feature ek "central control room" jaisa hai jo sabko ek jagah manage karta hai, 
