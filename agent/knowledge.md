@@ -2490,3 +2490,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Sirf headline padh kar ek choti si guide:  **Naya Kya Hai?** Ye tech community ke "naye projects" hain, jismein developers apne tools ya ideas ko launch karte hain. Har ek ka ek specific domain hai—educational se le kar security tak.  **Developer Ke Liye Kaam Ka Hai:** Ye headlines "Show HN" format use karte hain, jo basically developers ke liye ek exposure platform hai. Agar aap developer hain toh: - Ye dikhata ke tarah kaam karna seekhein. - Apne projects ka feedback lein. - Community se connect karke apne skills naya deein.
+
+## 2027-01-01 — seekha (14 cheezein)
+
+- Meet The Yes-No Machine
+- Vibe coded Real2Sim 3D reconstruction pipeline [video]
+- Show HN: SkillForum – A shared, self-hosted memory for AI agents
+- Show HN: Local Link – Portable AI Agents (MIT/Apache)
+- Swift Code Graph: Save Tokens on Large Projects
+- In-Context Abliteration: Refusal Suppression Through Conversation Priming
+- Ricochet 365 – A deterministic daily 1-shot physics puzzle for 2027
+- Anthropic to audit data practices, vendor ties after privacy incidents
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Ye headlines ek range cover karte hain—khel-kud se lekar serious research tak. Hinglish mein 3 line ka lesson yeh hai:  **Funday aur Experiments:** *   **"Yes-No Machine"** aur **"Ricochet 365"** dikhate hain ki sirf constraints (haan/na ya ek shot) ko kitna mazedar banaya ja sakta hai. *   **"Vibe coded Real2Sim"** aur **"Local Link"** samajhate hain ki AI ka future kitna "portable" aur "atmosphere-based" ban raha hai, log technical details se upar "vibe" feel karna chahte hain.  **Developer kaam aur Tech Trends:** *   **"SkillForum"** aur **"Portable AI Agents"** dikhate hain ki AI agents ka
