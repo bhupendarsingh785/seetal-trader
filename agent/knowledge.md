@@ -2452,3 +2452,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Headlines ko padhein, Hinglish me samajhein, aur 3 lines me seekhein.  **Rich Sutton's Lecture on "Deconstructing Reinforcement Learning" at ICML 2009** Yeh us lecture ka classik moment hai jismein reinforcement learning (RL) ka future likha hua hai. Sutton ne "Bitter Lesson" bataya—computing power aur experience se seekhna human intuition se zyada farak padata hai. Developer ke liye yeh yeh sikhata hai ki models ko zyada data aur compute dene se better results milete hain, complex algorithms ko ignore karna seekhna chahiye.  **Prepping for the AI Hackening** Yeh "hackening" (hacking + maratho
+
+## 2027-01-01 — seekha (14 cheezein)
+
+- Seneca Analysis
+- Reclaim your Google TV with a custom launcher
+- Show HN: Creating lean proofs for more minor theories with public agents
+- Interesting Research from 1926
+- From Requests to Programs: Agent-Aware Scheduling in vLLM-Router
+- Design Telemetry for Downsampling
+- The Rest Is Noise
+- Open Game Master – Self Hosted D&D Server with AI DM
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Right, here’s the lowdown on what’s fresh and what actually matters for devs:  ---  ### What’s New / Trending - **Reclaim your Google TV with a custom launcher** – People are hacking back the stock UI. Expect more root-friendly builds and third-party homescreens dropping soon. - **Open Game Master – Self Hosted D&D Server with AI DM** – Full-blown tabletop AI running locally. GMs are testing it for campaign prep and real-time narration. - **Show HN: Creating lean proofs for more minor theories with public agents** – A niche but active corner of automated reasoning. People are wiring up LLMs to
