@@ -2471,3 +2471,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Right, here’s the lowdown on what’s fresh and what actually matters for devs:  ---  ### What’s New / Trending - **Reclaim your Google TV with a custom launcher** – People are hacking back the stock UI. Expect more root-friendly builds and third-party homescreens dropping soon. - **Open Game Master – Self Hosted D&D Server with AI DM** – Full-blown tabletop AI running locally. GMs are testing it for campaign prep and real-time narration. - **Show HN: Creating lean proofs for more minor theories with public agents** – A niche but active corner of automated reasoning. People are wiring up LLMs to
+
+## 2027-01-01 — seekha (14 cheezein)
+
+- Show HN: EverydaySpace lets you plan and write offline in the browser
+- Show HN: Claude Account Switcher for Windows
+- DarkSword iPhone hack: malware hides on bank, government and hospital websites
+- Show HN: F1 News – HN Style Site for F1 Fans
+- Firefox gained 8M users from EU rules, Mozilla CEO tells Fortune
+- Bite Club: The shark-attack-survivor group you hope to never join
+- An optimizing Python compiler for a 4-bit computer with 16 bytes of memory
+- Zero external dependencies and Pure-Rust P2P
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** Sirf headline padh kar ek choti si guide:  **Naya Kya Hai?** Ye tech community ke "naye projects" hain, jismein developers apne tools ya ideas ko launch karte hain. Har ek ka ek specific domain hai—educational se le kar security tak.  **Developer Ke Liye Kaam Ka Hai:** Ye headlines "Show HN" format use karte hain, jo basically developers ke liye ek exposure platform hai. Agar aap developer hain toh: - Ye dikhata ke tarah kaam karna seekhein. - Apne projects ka feedback lein. - Community se connect karke apne skills naya deein.
