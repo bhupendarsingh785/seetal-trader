@@ -2,7 +2,7 @@
   "paused": false,
   "learn_count": 135,
   "last_learn": "2027-01-02T01:46:07Z",
-  "score": 100,
+  "score": 101,
   "history": [
     {
       "at": "2026-12-18T00:04:08Z",
@@ -256,14 +256,6 @@
     }
   ],
   "brain": [
-    {
-      "at": "2026-12-18T23:39:34Z",
-      "chuna": [],
-      "wajah": [
-        "sab kaam ho chuke — khud naye kaam dhoondhe"
-      ],
-      "hua": []
-    },
     {
       "at": "2026-12-19T02:39:14Z",
       "chuna": [
@@ -745,6 +737,14 @@
       ],
       "wajah": [
         "aaj ke din ki pehli baat likhni hai"
+      ],
+      "hua": []
+    },
+    {
+      "at": "2027-01-02T07:23:41Z",
+      "chuna": [],
+      "wajah": [
+        "sab kaam ho chuke — khud naye kaam dhoondhe"
       ],
       "hua": []
     }
