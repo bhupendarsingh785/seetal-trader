@@ -2509,3 +2509,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** Ye headlines ek range cover karte hain—khel-kud se lekar serious research tak. Hinglish mein 3 line ka lesson yeh hai:  **Funday aur Experiments:** *   **"Yes-No Machine"** aur **"Ricochet 365"** dikhate hain ki sirf constraints (haan/na ya ek shot) ko kitna mazedar banaya ja sakta hai. *   **"Vibe coded Real2Sim"** aur **"Local Link"** samajhate hain ki AI ka future kitna "portable" aur "atmosphere-based" ban raha hai, log technical details se upar "vibe" feel karna chahte hain.  **Developer kaam aur Tech Trends:** *   **"SkillForum"** aur **"Portable AI Agents"** dikhate hain ki AI agents ka
+
+## 2027-01-02 — seekha (14 cheezein)
+
+- U.S. and Israel launch major new attack on Iran
+- AI Has Dehumanized Me
+- Show HN: Elephant-1, a 123M model with 1M context and 512 bytes/token KV cache
+- StatementToAny
+- 2026 in LLMs: The year of tools in a loop
+- Show HN: Mochi – free, offline dictation for Windows and Mac, written in Blood
+- I still prefer paper statements
+- A man who walked around Japan – and then from China to Vietnam
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** **U.S. and Israel launch major new attack on Iran** *Kya naya:* Ye headline yaad dilati hai geopolitical tensions ke baare mein, jo kisi bhi naye tech developments ke aage impact dal sakti hai. Ye sirf ek "news item" nahi, balki global stability ka signal hai jo investor sentiment ya global tech supply chains ko effect kar sakta hai.  *Developer ke liye kaam:* Agar aap international APIs ya data pipelines deal karte hain, toh ye moment regional disruptions ya sanctions ke karan "down time" ya access issues cause kar sakti hai. Khayal rakhein global incidents tech infrastructure ko suddenly slo
