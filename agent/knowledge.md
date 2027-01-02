@@ -2528,3 +2528,22 @@ _Ye file OpenYug khud bharta hai. Har run par naya hissa neeche judta hai._
 - Public monitoring adds alerts for generic patterns
 
 **Sabak:** **U.S. and Israel launch major new attack on Iran** *Kya naya:* Ye headline yaad dilati hai geopolitical tensions ke baare mein, jo kisi bhi naye tech developments ke aage impact dal sakti hai. Ye sirf ek "news item" nahi, balki global stability ka signal hai jo investor sentiment ya global tech supply chains ko effect kar sakta hai.  *Developer ke liye kaam:* Agar aap international APIs ya data pipelines deal karte hain, toh ye moment regional disruptions ya sanctions ke karan "down time" ya access issues cause kar sakti hai. Khayal rakhein global incidents tech infrastructure ko suddenly slo
+
+## 2027-01-02 — seekha (14 cheezein)
+
+- Faster Go maps with Swiss Tables (2025)
+- DJ Q-Bert's Skratchy Seal Looper Reels for Real
+- Why bytecode interpreters for languages are so popular
+- Top Predictions for AI in 2027
+- Show HN: BreadPilot v0.7.0: 3D electronics lab gets a signed packs library
+- Doing more with less in the age of AI
+- I Miss When Technology Was Just Annoying
+- Show HN: Felt
+- GitHub Changelog
+- Secret scanning adds Anthropic and Baseten detectors
+- Automations cron trigger and more in Copilot for JetBrains
+- Secret scanning adds CrowdStrike and GoDaddy detectors
+- Secret scanning adds a detector for Confluent
+- Public monitoring adds alerts for generic patterns
+
+**Sabak:** # Headlines: Naya Kyun Hai aur Developer Ke Liye Kya Kaam Hai  ---  ## 1. Faster Go Maps with Swiss Tables (2025) **Naya Kya Hai?**   Go 2.24 mein naye Swiss Table-based map implementation ka introduction hua hai. Traditional hash maps chaining collisions se slow ho jaate the, par Swiss tables balanced binary search trees ke concept ko use karke O(log n) performance guarantee deti hain—har condition mein consistent speed. Isse Go maps memory-efficient bane hain aur large datasets ke liye predict perform karte hain.  **Developer Ke Liye Kya Kaam Hai?**   Agar aap Go likhte hain, toh aapko colle
